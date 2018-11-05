@@ -5,6 +5,7 @@
 ### 2.1 Introduction to MoveIt!
 [Read this](https://moveit.ros.org/documentation/concepts) carefully
 - Explain why is MoveIt! worth replacing your gotoXY service ?
+- In what way could they be merged ?
 
 ### 2.2 Setup MoveIt! package
 Launch the setup assistant :  ``` roslaunch moveit_setup_assistant setup_assistant.launch ```
