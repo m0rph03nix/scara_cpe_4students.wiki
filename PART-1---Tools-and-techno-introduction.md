@@ -12,6 +12,8 @@
 		 - What's the joints name ?
 		 - What's the exact distance between base_link and the effector when the arm is straight ?
 
+![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/scara_gazebo.gif?raw=true "scara gazebo")
+
 ### 1.2 GAZEBO simulation and Rviz vizualisation
 - Kill previous nodes
 - What is Gazebo ? What is Rviz ? In what are they completly different tools ?
