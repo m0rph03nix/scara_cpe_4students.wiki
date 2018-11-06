@@ -19,7 +19,8 @@ Launch the setup assistant :  ``` roslaunch moveit_setup_assistant setup_assista
 - *end_link* is the link of the effector
 - In ``` scara_cpe_4students ``` , name your packet ``` scara_cpe_moveit ```
 - Once your new packet is generated, quit, make, source, and launch ``` demo.launch ``` from ``` scara_cpe_moveit ```
-  - Click on [x] Allow Approximate IK solution 
+  - Click on [checkbox:checked] Allow Approximate IK solution 
   - Drag the "blue ball" to change the query goal state
-  - In the *Planning* tab, click ok *Plan and Execute*
+  - In the *Planning* tab, click on *Plan and Execute* and observe
+  - In the *Planning* tab, in the *Query* area, in the *Select Goal State* sub-area, select one of your robot pose, click on *Plan and Execute* and observe
 
