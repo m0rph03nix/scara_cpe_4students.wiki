@@ -158,7 +158,8 @@ In the folder ```world``` of your ```scara_cpe_gazebo``` package, the model is c
     </include>
 ```
 
-So now let's give to MoveIt! the point cloud from the kinect camera in gazebo.
+From now on, you have got the kinect topics as if you where working with a real kinect camera. So now let's give to MoveIt! the point cloud from the kinect camera in gazebo.
+
 In the folder ```config``` of your ```scara_cpe_moveit``` package, create the file ```sensors.yaml```. Fill it in with this content (pay attention to change the point_cloud_topic path) : 
 ```yaml
 sensors:
@@ -169,6 +170,45 @@ sensors:
     padding_offset: 0.1
     padding_scale: 1.0
     filtered_cloud_topic: filtered_cloud
+```
+
+In the folder ```launch``` of your ```scara_cpe_moveit``` package, open the file ```sensor_manager.launch.xml``` and fill it in with this content : 
+```xml
+<launch>
+
+  # This file makes it easy to include the settings for sensor managers 
+
+  # Sensor configuration files
+  <rosparam command="load" file="$(find scara_cpe_moveit)/config/sensors.yaml" />
+
+  # Params for the octomap monitor
+  <param name="octomap_frame" type="string" value="map" />
+  <param name="octomap_resolution" type="double" value="0.025" />
+  <param name="max_range" type="double" value="1.0" />
+
+  # Load the robot specific sensor manager; this sets the moveit_sensor_manager ROS parameter
+  <arg name="moveit_sensor_manager" default="scara_cpe" />
+  <include file="$(find scara_cpe_moveit)/launch/$(arg moveit_sensor_manager)_moveit_sensor_manager.launch.xml" />
+  
+</launch>
+```
+
+Alternative ! In place of the previous step you can also fill the empty file ```scara_cpe_moveit_sensor_manager.launch.xml``` with this content : 
+
+```xml
+<launch>
+
+  # This file makes it easy to include the settings for sensor managers 
+
+  # Sensor configuration files
+  <rosparam command="load" file="$(find scara_cpe_moveit)/config/sensors.yaml" />
+
+  # Params for the octomap monitor
+  <param name="octomap_frame" type="string" value="map" />
+  <param name="octomap_resolution" type="double" value="0.025" />
+  <param name="max_range" type="double" value="1.0" />
+
+</launch>
 ```
 
 
