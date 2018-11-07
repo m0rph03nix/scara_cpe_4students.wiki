@@ -115,8 +115,60 @@ In ```scara_cpe_description/urdf/``` the controller is loaded in ```scara_cpe.ga
 
 ### 3.3 Add a sensor (Kinect from Gazebo) to MoveIt!
 You noticed a Kinect camera in your Gazebo environnement (if you did well the configuration setup in [Home](https://github.com/m0rph03nix/scara_cpe_4students/wiki)).
-Moveit can 
+Moveit can compute obstacle avoidance with a pointcloud input, so let's try to do so.
+But first, here is the implementation of the camera in our gazebo environnement:
 
-In folder ```config``` of your ```scara_cpe_moveit``` package
+In ```~/.gazebo/models/kinect_ros``` you can find a ```model.sdf``` file in which you can find the call of the camera plugin : 
+```xml
+        <plugin name="camera_plugin" filename="libgazebo_ros_openni_kinect.so">
+          <baseline>0.2</baseline>
+          <alwaysOn>true</alwaysOn>
+          <!-- Keep this zero, update_rate in the parent <sensor> tag
+            will control the frame rate. -->
+          <updateRate>0.0</updateRate>
+          <cameraName>camera_ir</cameraName>
+          <imageTopicName>/camera/depth/image_raw</imageTopicName>
+          <cameraInfoTopicName>/camera/depth/camera_info</cameraInfoTopicName>
+          <depthImageTopicName>/camera/depth/image_raw</depthImageTopicName>
+          <depthImageInfoTopicName>/camera/depth/camera_info</depthImageInfoTopicName>
+          <pointCloudTopicName>/camera/depth/points</pointCloudTopicName>
+          <frameName>camera_link</frameName>
+          <pointCloudCutoff>0.05</pointCloudCutoff>
+          <distortionK1>0</distortionK1>
+          <distortionK2>0</distortionK2>
+          <distortionK3>0</distortionK3>
+          <distortionT1>0</distortionT1>
+          <distortionT2>0</distortionT2>
+          <CxPrime>0</CxPrime>
+          <Cx>0</Cx>
+          <Cy>0</Cy>
+          <focalLength>0</focalLength>
+          <hackBaseline>0</hackBaseline>
+        </plugin>
+```
+
+In the folder ```world``` of your ```scara_cpe_gazebo``` package, the model is called in the file ```scara_cpe.world``` from which you can see an extract : 
+
+```xml
+    <include>
+      <uri>model://kinect_ros</uri>
+      <name>kinect_ros</name>
+      <pose>0 -0.3 0.2 0 0.3 1.57079632679</pose>
+      <static>1</static>
+    </include>
+```
+
+So now let's give to MoveIt! the point cloud from the kinect camera in gazebo.
+In the folder ```config``` of your ```scara_cpe_moveit``` package, create the file ```sensors.yaml```. Fill it in with this content (pay attention to change the point_cloud_topic path) : 
+```yaml
+sensors:
+  - sensor_plugin: occupancy_map_monitor/PointCloudOctomapUpdater
+    point_cloud_topic: <pointCloudTopicName> # <pointCloudTopicName> must be replace by the point could topic path (name)
+    max_range: 1.2
+    point_subsample: 1
+    padding_offset: 0.1
+    padding_scale: 1.0
+    filtered_cloud_topic: filtered_cloud
+```
 
 
