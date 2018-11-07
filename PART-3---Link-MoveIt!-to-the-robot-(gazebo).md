@@ -111,3 +111,12 @@ In ```scara_cpe_description/urdf/``` the controller is loaded in ```scara_cpe.ga
     </actuator>
   </transmission>  
 ```
+
+
+### 3.3 Add a sensor (Kinect from Gazebo) to MoveIt!
+You noticed a Kinect camera in your Gazebo environnement (if you did well the configuration setup in [Home](https://github.com/m0rph03nix/scara_cpe_4students/wiki)).
+Moveit can 
+
+In folder ```config``` of your ```scara_cpe_moveit``` package
+
+
