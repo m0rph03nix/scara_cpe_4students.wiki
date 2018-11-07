@@ -35,6 +35,8 @@ Launch the [setup assistant](http://docs.ros.org/indigo/api/moveit_tutorials/htm
   - In the *Planning* tab, in the *Query* area, in the *Select Goal State* sub-area, select one of your robot pose, click on *Plan and Execute* and observe
   - In the **MotionPlanning** display area, check and uncheck the different options (e.g. Planning Request / Query Goal State ) until you feel confident about what is what
 
+| ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/Rviz_Moveit.png))  *View of Rviz + MoveIt plugin after launching demo.launch and dragging the query goal state* |
+|:----------:|
 
 ### 2.3 Python program (moveit_commander) to move your robot with MoveIt!
 Read and try to understand the [moveit_commander (Move Group Python Interface) Tutorial](http://docs.ros.org/indigo/api/moveit_tutorials/html/doc/pr2_tutorials/planning/scripts/doc/move_group_python_interface_tutorial.html). If needed, through the following questions, check the [moveit_commander API](http://docs.ros.org/indigo/api/moveit_commander/html/classmoveit__commander_1_1move__group_1_1MoveGroupCommander.html)
