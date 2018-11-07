@@ -19,7 +19,7 @@ Launch the [setup assistant](http://docs.ros.org/indigo/api/moveit_tutorials/htm
   - Add joints (of the robot)
   - Add links (of the robot)
   - Add kinematics (of the robot)
-- Add 3 poses : "straight", "right", "left"
+- Add 3 poses : "straight" [0.0, 0.0], "right" [-0.4, 0.4], "left"[1.0, -1.0] 
 - *end_link* is the link of the effector
 - In ``` scara_cpe_4students ``` , name your packet ``` scara_cpe_moveit ```
 - Once your new packet is generated, quit, make, source, and launch ``` demo.launch ``` from ``` scara_cpe_moveit ```
