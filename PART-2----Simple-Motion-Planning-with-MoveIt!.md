@@ -37,7 +37,7 @@ Launch the [setup assistant](http://docs.ros.org/indigo/api/moveit_tutorials/htm
 
 
 ### 2.3 Python program (moveit_commander) to move your robot with MoveIt!
-Read and try to understand the [moveit_commander (Move Group Python Interface) Tutorial](http://docs.ros.org/indigo/api/moveit_tutorials/html/doc/pr2_tutorials/planning/scripts/doc/move_group_python_interface_tutorial.html). If needed, through the following questions, check tht [moveit_commander API](http://docs.ros.org/indigo/api/moveit_commander/html/classmoveit__commander_1_1move__group_1_1MoveGroupCommander.html)
+Read and try to understand the [moveit_commander (Move Group Python Interface) Tutorial](http://docs.ros.org/indigo/api/moveit_tutorials/html/doc/pr2_tutorials/planning/scripts/doc/move_group_python_interface_tutorial.html). If needed, through the following questions, check the [moveit_commander API](http://docs.ros.org/indigo/api/moveit_commander/html/classmoveit__commander_1_1move__group_1_1MoveGroupCommander.html)
 Let's create a new package (still beside the others) called ```scara_cpe_apps```. 
 
 In a ```script/``` folder create the file ```moveit_test_named_target.py```
