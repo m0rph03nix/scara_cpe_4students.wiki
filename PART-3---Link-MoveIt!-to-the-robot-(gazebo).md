@@ -193,7 +193,7 @@ In the folder ```launch``` of your ```scara_cpe_moveit``` package, open the file
 </launch>
 ```
 
-Alternative ! In place of the previous step you can also fill the empty file ```scara_cpe_moveit_sensor_manager.launch.xml``` with this content : 
+Alternative ! In place of the previous step you can also fill the empty file ```scara_cpe_moveit_sensor_manager.launch.xml``` (as it is called by the previous file) with this content : 
 
 ```xml
 <launch>
@@ -211,4 +211,10 @@ Alternative ! In place of the previous step you can also fill the empty file ```
 </launch>
 ```
 
+Finally we can test:
+- Launch first gazebo : ```roslaunch scara_cpe_gazebo gazebo_scara_playground.launch``` 
+- Then launch MoveIt! : ```roslaunch scara_cpe_moveit moveit_planning_gazebo.launch```
+- In gazezo, add a default box in the field of view of the kinect
+
+Comment what you observe. 
 
