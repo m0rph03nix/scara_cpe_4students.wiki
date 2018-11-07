@@ -28,7 +28,7 @@
 		- include ``` gazebo_scara_playground.launch ```
 		- call Rviz with the rviz file you just created
 
-| ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/gazebo_at_start.png))  *View of Rviz + the GUI after launching scara_cpe_gui.launch* |
+| ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/gazebo_at_start.png))  *View of Gazebo after launching gazebo_scara_playground.launch* |
 |:----------:|
 
 ### 1.3 ROS Actions and controllers
