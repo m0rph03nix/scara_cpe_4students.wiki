@@ -216,5 +216,5 @@ Finally we can test:
 - Then launch MoveIt! : ```roslaunch scara_cpe_moveit moveit_planning_gazebo.launch```
 - In gazezo, add a default box in the field of view of the kinect
 
-Comment what you observe. 
+Comment what you observe. Is the robot arm considered as an obstacle ? Can we see the purple cylinder obstacle ? With a more appropriate environment setting, what is the necessary strategy to avoid obstacles ? 
 
