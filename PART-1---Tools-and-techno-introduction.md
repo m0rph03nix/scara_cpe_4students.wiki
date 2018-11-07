@@ -59,6 +59,6 @@
 		- Optimise the selection of the option "top elbow" and "down elbow" by keeping the one with shortest angles (delta) to reach.
 -  In ```scara_cpe_kinematics/launch``` , create  ```ik_gazebo.launch``` :
 	- Include ``` gazebo_scara_playground.launch ```
-	- Call ``` gazebo_trajectory_action_client_test.py``` 
+	- Call ``` ik_service_action_client.py``` 
 
 
