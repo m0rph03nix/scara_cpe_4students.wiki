@@ -12,7 +12,9 @@
 		 - What's the joints name ?
 		 - What's the exact distance between base_link and the effector when the arm is straight ?
 
-![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/scara_gazebo.gif?raw=true "scara gazebo")
+
+| ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/Rviz_scara_gui.png))  *View of Rviz + the GUI after launching scara_cpe_gui.launch* |
+|:----------:|
 
 ### 1.2 GAZEBO simulation and Rviz vizualisation
 - Kill previous nodes
