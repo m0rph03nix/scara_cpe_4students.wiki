@@ -4,6 +4,7 @@
 Read this :
 - [MoveIt Concept](https://moveit.ros.org/documentation/concepts) 
 - [KDL Kinematics solver limitation](https://answers.ros.org/question/152591/kdl-kinematics-solver-limitations/). Read - ["Writing an Inverse Kinematics Solver for ROS"](https://medium.com/careers-nymble/writing-an-inverse-kinematics-solver-for-ros-17b90c8677b5)
+
 Answer those questions :
 - Explain why is MoveIt! worth replacing your gotoXY service ?
 - In what way could they be merged ? 
