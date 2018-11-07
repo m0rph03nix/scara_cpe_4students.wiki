@@ -7,7 +7,8 @@ Read this :
 
 Answer those questions :
 - Explain why is MoveIt! worth replacing your gotoXY service ?
-- In what way could they be merged ? 
+- What are the limitations of the default solver
+- In what way could a MoveIt! solution be merged with your analytical IK solution ? 
 
 
 
