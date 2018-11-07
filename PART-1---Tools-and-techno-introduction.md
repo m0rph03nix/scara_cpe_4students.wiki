@@ -32,7 +32,7 @@
 |:----------:|
 
 ### 1.3 ROS Actions and controllers
-- Read [the wiki page of actionlib](http://wiki.ros.org/actionlib) and sum up in a few lines what is a ROS action. Take also a glance to [this example](http://wiki.ros.org/dynamixel_controllers/Tutorials/Creatingdynamixelactionclient) more relevant for your application. 
+- Read [the wiki page of actionlib](http://wiki.ros.org/actionlib) and sum up in a few lines what is a ROS action. Take also a glance to [this example](http://wiki.ros.org/dynamixel_controllers/Tutorials/Creatingdynamixelactionclient), more relevant for your application. 
 - List the availables topics and identify a ROS Action. 
 - Write an action client in python to send 1,5 rad to each joint. Consider the following instructions :
 	- Package (new) : ```scara_cpe_kinematics``` 
