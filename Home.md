@@ -1,7 +1,8 @@
+
 # scara_cpe
 
 ## Description
-Scara_cpe is a little robot arm designed by Raphael Leber. This robot had been designed for educationnal purposes. It is used in practical work in the engineering school CPE LYON, France.
+Scara_cpe is a little robot arm designed by Raphael Leber. This robot had been created for educationnal purposes. It is used in practical work in the engineering school CPE LYON, France.
 
 The packages are described as follows :
 - scara_cpe_description :
@@ -12,6 +13,7 @@ The packages are described as follows :
 - scara_cpe_gazebo : 
   - Specific files for the gazebo simulation
 
+![scara_cpe_photo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/scara_cpe_photo.jpg)
 
 ### Material description
 The scara_cpe is a robot arm is a simplified version of a scara industrial robot. 
@@ -37,16 +39,6 @@ A report and the code (commented) must be deposited on CPE e-Campus before the e
 This practical work counts for 1/3 of the final grade
 The examination will be a 4 hours individual practical work. It counts for 2/3 of the final grade. Your evaluated skills will start from URDF design to collision avoidance with MoveIt!
 
-## PART 1 - Tools and techno introdcution
+## PART 1 - Tools and techno introduction
 [Link to the PART1](https://github.com/m0rph03nix/scara_cpe_4students/wiki/PART-1---Tools-and-techno-introduction)
-
-[//]: # (## PART 2 - Motion Planning with MoveIt!)
-
-[//]: # (## PART 3 - Obstacle Avoidance with MoveIt!)
-
-[//]: # (## PART 4 - Link with real Robot)
-
-
-
-[//]: # (```mermaid graph LR A[Test_node1] -- /test_topic --> B[Test_node2] ```)
 
