@@ -55,13 +55,14 @@ In this python file, write a program with a class called ```moveit_test_poses```
 
 In the ```script/``` folder create the file ```moveit_test_path.py```
 In this python file, write a program with a class called ```moveit_test_path``` with the following instructions:
+- <span style="color:red">red</span>
 - While the node is ON, move from point B to D, from D to B, and so on...
 - Use the method ```compute_cartesian_path() 
 
 In the ```script/``` folder create the file ```moveit_test_fails.py```
 In this python file, write a program with a class called ```moveit_test_fails``` with the following sequence :
-- Use the method set_named_target() to move in "straight" position, then try to move to the pose [0, 13] with set_joint_value_target(Pose, True). Comment your observation
-- Try to move to the pose [11, 5] with set_joint_value_target(Pose, True). Comment your observation (gazebo)
+- Use the method set_named_target() to move in "straight" position, then try to move to the pose [0, 13] cm with set_joint_value_target(Pose, True). Comment your observation
+- Try to move to the pose [11, 5] cm with set_joint_value_target(Pose, True). Comment your observation (gazebo)
 - Use the method set_named_target() to go to "right", the use set_joint_value_target(Pose, True) to go to A. Comment your observation (gazebo). 
 
 
