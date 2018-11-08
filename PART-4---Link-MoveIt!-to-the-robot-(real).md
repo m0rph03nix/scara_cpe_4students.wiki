@@ -3,13 +3,13 @@
 In the part 3 you linked MoveIt! with gazebo. Let's drive the real robot, and then link it to MoveIt!
 
 Prepare your robot:
-- Plug the **USB2AX** dongle to your computer and connect it to the **SMPS2Dynamixel** module (power hub)
-- Plug the power supply (check it's set to 12V) to the **SMPS2Dynamixel** module (power hub) 
-- Link the **SMPS2Dynamixel** module to the first motor of the robot
+- Plug the *USB2AX* dongle to your computer and connect it to the *SMPS2Dynamixel* module (power hub)
+- Plug the power supply (check it's set to 12V) to the *SMPS2Dynamixel* module (power hub) 
+- Link the *SMPS2Dynamixel* module to the first motor of the robot
 - Check that the 2 motors are linked with a cable
 - Hold the robot by placing your computer case on the bracket
 
-| [Picture of the robot well installed]() *Picture of the robot well installed* |
+| [Picture of the robot well installed]()       **Picture of the robot well installed** |
 |:---------------------------------------:|
 
 ### 4.1 Real robot joint state publisher
