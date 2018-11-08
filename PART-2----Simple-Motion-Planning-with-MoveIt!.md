@@ -40,6 +40,9 @@ Launch the [setup assistant](http://docs.ros.org/indigo/api/moveit_tutorials/htm
 
 ### 2.3 Python program (moveit_commander) to move your robot with MoveIt!
 Read and try to understand the [moveit_commander (Move Group Python Interface) Tutorial](http://docs.ros.org/indigo/api/moveit_tutorials/html/doc/pr2_tutorials/planning/scripts/doc/move_group_python_interface_tutorial.html). If needed, through the following questions, check the [moveit_commander API](http://docs.ros.org/indigo/api/moveit_commander/html/classmoveit__commander_1_1move__group_1_1MoveGroupCommander.html)
+
+Note : The methods behind the button *Plan and Execute* are ```plan()``` and ```execute()```
+
 Let's create a new package (still beside the others) called ```scara_cpe_apps```. 
 
 In a ```script/``` folder create the file ```moveit_test_named_target.py```
@@ -55,7 +58,7 @@ In this python file, write a program with a class called ```moveit_test_poses```
 
 In the ```script/``` folder create the file ```moveit_test_path.py```
 In this python file, write a program with a class called ```moveit_test_path``` with the following instructions:
-- <span style="color:red">red</span>
+- FIX : move to another position than "straight" with set_named_target() or set_joint_value_target()
 - While the node is ON, move from point B to D, from D to B, and so on...
 - Use the method ```compute_cartesian_path() 
 
