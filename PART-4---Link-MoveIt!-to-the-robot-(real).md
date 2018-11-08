@@ -12,11 +12,13 @@ Prepare your robot:
 | [Picture of the robot well installed]()       **Picture of the robot well installed** |
 |:---------------------------------------:|
 
+By default we will work in the package ```scara_cpe_robot``` for this whole PART.
+
 ### 4.1 Real robot dynamixel interface
 
 At the end of this section, you will move the real robot and its position will be displayed on Rviz.
 
-In the package ```scara_cpe_robot``` complete the file ```state_publisher_student.py``` in order to your own joint state publisher. In brief : Read the name, position, effort and speed of each motor, and publish them on the ```/joint_states``` topic with the ```JointState``` type of ```sensor_msgs.msg```. In other words, translate the ```JointState``` type from ```dynamixel_msgs.msg``` in ```JointState``` type from ```sensor_msgs.msg```.
+Complete the file ```state_publisher_student.py``` in order to create your own joint state publisher. In brief : Read the name, position, effort and speed of each motor, and publish them on the ```/joint_states``` topic with the ```JointState``` type of ```sensor_msgs.msg```. In other words, translate the ```JointState``` type from ```dynamixel_msgs.msg``` in ```JointState``` type from ```sensor_msgs.msg```.
 
 Copy ```scara_cpe_gui.launch``` and rename it ```scara_cpe_bringup.launch```. Modify it as it follow : 
 - Remove the GUI
@@ -24,5 +26,14 @@ Copy ```scara_cpe_gui.launch``` and rename it ```scara_cpe_bringup.launch```. Mo
 - include the 2 launch files for dynamixel motors
 
 In a terminal, move each joint with the dynamixel command topic and check that the Rviz robot model follows the real robot movement. Otherwise check the previous steps.
+
+
+### 4.2 Implement the effector (electro-magnet)
+
+Plug the electronic board which drives the electromagnet and check its serial port name. 
+Complete the file ```emagnet_student.cpp``` with the following instructions : 
+- When you read 1 on the serial port, publish *true* on the topic ```/detect_metal_pub```. When you read 0, publish *false*
+- Check the name of the topic implemented to catch a coin
+- Check your CMakeList and modify it if needed
 
 
