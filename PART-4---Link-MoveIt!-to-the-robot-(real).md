@@ -12,7 +12,9 @@ Prepare your robot:
 | [Picture of the robot well installed]()       **Picture of the robot well installed** |
 |:---------------------------------------:|
 
-### 4.1 Real robot joint state publisher
+### 4.1 Real robot dynamixel interface
+
+At the end of this section, you will move the real robot and its position will be displayed on Rviz.
 
 In the package ```scara_cpe_robot``` complete the file ```state_publisher_student.py``` in order to your own joint state publisher. In brief : Read the name, position, effort and speed of each motor, and publish them on the ```/joint_states``` topic with the ```JointState``` type of ```sensor_msgs.msg```. In other words, translate the ```JointState``` type from ```dynamixel_msgs.msg``` in ```JointState``` type from ```sensor_msgs.msg```.
 
@@ -21,6 +23,6 @@ Copy ```scara_cpe_gui.launch``` and rename it ```scara_cpe_bringup.launch```. Mo
 - Replace the standard joint state publisher by your own
 - include the 2 launch files for dynamixel motors
 
-Plug
+In a terminal, move each joint with the dynamixel command topic and check that the Rviz robot model follows the real robot movement. Otherwise check the previous steps.
 
 
