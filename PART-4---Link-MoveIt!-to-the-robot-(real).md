@@ -36,4 +36,8 @@ Complete the file ```emagnet_student.cpp``` with the following instructions :
 - Check the name of the topic implemented to catch a coin
 - Check your CMakeList and modify it if needed
 
+Run your new node and test : 
+- Listen to /detect_metal_pub . Place and remove coins and observe
+- With the other topic try to catch a coin and release it
+
 
