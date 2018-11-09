@@ -25,7 +25,7 @@ controller_list:
 
 
 
-Still in your moveit package, edit the empty file ```scara_cpe_moveit_controller_manager.launch.xml``` and fill it with the following content : 
+Still in your moveit package, edit the empty file ```scara_cpe_moveit_controller_manager.launch.xml``` and fill it with the following content (just 1 little modification to do): 
 ```xml
 <launch>
 
