@@ -25,6 +25,7 @@ Copy ```scara_cpe_gui.launch``` and rename it ```scara_cpe_bringup.launch```. Mo
 - Replace the standard joint state publisher by your own
 - include the 2 launch files for dynamixel motors
   - Check in the controller manager that the serial port name matches with the pluged dongle
+  - The robot given to you works with a baudrate of 1Mb/s (change it the controller manager if needed)
 
 In a terminal, move each joint with the dynamixel command topic and check that the Rviz robot model follows the real robot movement. Otherwise check the previous steps.
 
