@@ -12,8 +12,6 @@ Answer those questions :
 - In what way could a MoveIt! solution be associated with your analytical IK solution ? 
 
 
-
-
 ### 2.2 Setup MoveIt! package
 We will create a MoveIt package for the scara_cpe robot with a dedicated tool.
 Launch the [setup assistant](http://docs.ros.org/indigo/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html) :  ``` roslaunch moveit_setup_assistant setup_assistant.launch ```
@@ -66,6 +64,10 @@ In the ```script/``` folder create the file ```moveit_test_fails.py```
 In this python file, write a program with a class called ```moveit_test_fails``` with the following sequence :
 - Use the method set_named_target() to move in "straight" position, then try to move to the pose [0, 13] cm with set_joint_value_target(Pose, True). Comment your observation
 - Try to move to the pose [11, 5] cm with set_joint_value_target(Pose, True). Comment your observation (gazebo)
-- Use the method set_named_target() to go to "right", the use set_joint_value_target(Pose, True) to go to A. Comment your observation (gazebo). 
+- Use the method set_named_target() to go to "right", the use set_joint_value_target(Pose, True) to go to A. Comment your observation 
 
+**NEW (update 9/11/2018)**:
+- Update your repository if needed : ```git pull```
+- Update your moveit package with ```roslaunch scara_cpe_moveit setup_assistant.launch``` and change the KDL solver by this one (analytical solution) : ```scara_cpe_scara_cpe_group_kinematics/IKFastKinematicsPlugin```
+- Run again ```moveit_test_fails.py``` and give a comment
 
