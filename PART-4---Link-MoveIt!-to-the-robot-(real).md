@@ -65,5 +65,8 @@ With the same sequence than ```moveCoins.py``` :
 - Attach a box to the effector when you get a coin and move it with the effector. The box represent the coin
 - Try obstacle avoidance and show your results
 
+| ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/ScenePlanning.gif)  *Example of collision avoidance with a box in the scene and another attached to the effector* |
+|:----------:|
+
 
 
