@@ -42,4 +42,28 @@ Run your new node and test :
 - Listen to /detect_metal_pub . Place and remove coins and observe
 - With the other topic try to catch a coin and release it
 
+### 4.3 Moveit and real robot
+
+With a bit more autonomy, try to link the real robot to moveit exactly as you did for the simulated (gazebo) robot. Create a new launch file for this purpose.
+
+### 4.4 Play with coins
+
+In ```scara_cpe_apps``` create the script ```moveCoins.py``` and write a program with the following sequence : 
+- Go to position A
+- Catch a coin
+- Go to position B
+- Release the coin
+
+### 4.5 Planning scene
+
+In ```scara_cpe_apps``` create the script ```moveCoinsPlanningScene.py```
+
+[Planning Scene](http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/move_group_python_interface/move_group_python_interface_tutorial.html#adding-objects-to-the-planning-scene)
+
+With the same sequence than ```moveCoins.py``` : 
+- Add a box to the scene (kind of virtual obstacle)
+- Attach a box to the effector when you get a coin and move it with the effector. The box represent the coin
+- Try obstacle avoidance and show your results
+
+
 
