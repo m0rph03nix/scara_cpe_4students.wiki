@@ -66,8 +66,7 @@ In this python file, write a program with a class called ```moveit_test_fails```
 - Try to move to the pose [11, 5] cm with set_joint_value_target(Pose, True). Comment your observation (gazebo) You can actually test it only after PART3... keep in mind !
 - Use the method set_named_target() to go to "right", the use set_joint_value_target(Pose, True) to go to A. Comment your observation 
 
-Then :
-- Update your repository if needed : ```git pull```
+Then : 
 - Update your moveit package with ```roslaunch scara_cpe_moveit setup_assistant.launch``` and change the KDL solver by this one (analytical solution) : ```scara_cpe_scara_cpe_group_kinematics/IKFastKinematicsPlugin```
 - Run again ```moveit_test_fails.py``` and give a comment
 
