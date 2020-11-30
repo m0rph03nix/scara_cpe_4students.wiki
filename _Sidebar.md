@@ -1,6 +1,5 @@
   
-  
-- __[Home](Home)__
+  __[Home](Home)__
 
 __1. [Tools and techno introduction](new-PART-1---Tools-and-techno-introduction)__
 
@@ -8,4 +7,11 @@ __2. [Motion Planning with MoveIt!](new-PART-2---Simple-Motion-Planning-with-Mov
 
 __3. [Link MoveIt! to the robot (real)](new-PART-3---Link-MoveIt!-to-the-robot-(real))__
 
-- __[Tips](Tips)__
+__4. Coming soon...__
+  
+    
+
+  __[Tips](Tips)__  
+    - [Packages to install on your own Ubuntu setup](#packages-to-install-on-your-own-ubuntu-setup)  
+    - [Add symbolic link of gazebo models](#add-symbolic-link-of-gazebo-models-as-requested-here)  
+    - [FAQ](#faq)
