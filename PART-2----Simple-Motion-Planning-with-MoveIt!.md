@@ -20,6 +20,7 @@ Launch the [setup assistant](http://docs.ros.org/indigo/api/moveit_tutorials/htm
 - Add a planning group:
   - name: scara_cpe_group
   - solver : KDL
+  - OMPL : I recommand RRTstar
   - Add joints (of the robot)
   - Add links (of the robot)
   - Add a kinematic chain (of the robot)

@@ -1,0 +1,45 @@
+# Setup
+
+## Packages to install on your own Ubuntu setup
+On the top of a full-desktop ROS install, you have to install the packages listed below.  
+Replace (of course) `melodic` by your own ROS distro.
+
+```shell
+ sudo apt-get install ros-melodic-controller-manager
+ sudo apt-get install ros-melodic-controller-interface 
+ sudo apt-get install ros-melodic-effort-controllers
+ sudo apt-get install ros-melodic-position-controllers
+ sudo apt-get install ros-melodic-velocity-controllers
+ sudo apt-get install ros-melodic-gazebo-ros-control
+ sudo apt-get install ros-melodic-joint-state-controller
+ sudo apt-get install ros-melodic-ros-controllers 
+ sudo apt-get install ros-melodic-gazebo-ros
+ sudo apt-get install ros-melodic-ros-control
+ sudo apt-get install ros-melodic-combined-robot-hw
+ sudo apt-get install ros-melodic-controller-interface 
+ sudo apt-get install ros-melodic-controller-manager
+ sudo apt-get install ros-melodic-controller-manager-msgs 
+ sudo apt-get install ros-melodic-joint-limits-interface 
+ sudo apt-get install ros-melodic-transmission-interface
+ sudo apt-get install ros-melodic-rqt-controller-manager 
+ ```
+
+ ## Add symbolic link of gazebo models (as requested [here](Home.md#set-up-configuration))
+
+```shell
+cd ~/.gazebo/models/
+# Replace (of course) the path below with your own
+ln -s ~/your_catkin_path/src/scara_cpe_4students/scara_cpe_gazebo/models/kinect_ros/ .
+```
+  
+  
+# FAQ
+
+- Robot looks well in Gazebo but seems to be messed up in Rviz 
+  
+    > Either a package is missing (check [here](#packages-to-install-on-your-own-ubuntu-setup))  
+
+    > Or you missed setup instructions [here](Home.md#set-up-configuration)
+
+    > In both cases you might see this warning : `Controller Spawner couldn't find the expected controller_manager ROS interface` somewhere in the logs
+

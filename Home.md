@@ -29,9 +29,9 @@ The robot is made of :
 
 ### Set up configuration
 - This project had been tested under ROS indigo
-- Git clone this project in the src of a catkin workspace (e.g. catkin_move/src) and source it in your bashrc
+- Git clone this project in the src of a catkin workspace (e.g. catkin_move/src) and source it in your `.bashrc`
 - In order to use Gazebo properly (french install only), in your bashrc add  ``` export LC_NUMERIC=C ``` 
-- Add a symbolic link (or a copy) of the "kinect_ros" folder (from scara_cpe_gazebo/models) in ~/.gazebo/models/
+- [Add a symbolic link](Tips.md#add-symbolic-link-of-gazebo-models-as-requested-here) (or a copy) of the "kinect_ros" folder (from scara_cpe_gazebo/models) in ~/.gazebo/models/
 
 
 ## CPE Pratical work instructions (goal, steps and evaluation)
@@ -43,4 +43,3 @@ The examination will be a 4 hours individual practical work. It counts for 2/3 o
 
 ## PART 1 - Tools and techno introduction
 [Link to the PART1](https://github.com/m0rph03nix/scara_cpe_4students/wiki/PART-1---Tools-and-techno-introduction)
-

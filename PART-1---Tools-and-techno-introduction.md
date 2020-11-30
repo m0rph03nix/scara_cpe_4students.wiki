@@ -5,12 +5,10 @@
 	- Move the arm with the GUI (user interface, here with 2 sliders to move the 2 joints)
 	 - Analyse the launch file :
 		 - Which nodes are launched ? 
-		 - Which node loads the urdf file ? 
-		 - Which node run the GUI ?
 		 - What is xacro ? Check how it's used in the urdf file ```scara_cpe_description/urdf/scara_cpe.xacro```
 	 - Check the URDF (xacro) file(s) :
 		 - What's the joints name ?
-		 - What's the exact distance between base_link and the effector when the arm is straight ?
+		 - What's the exact distance between base_link and the effector (TF) when the arm is straight ?
 
 
 | ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/Rviz_scara_gui.png)  *View of Rviz + the GUI after launching scara_cpe_gui.launch* |
@@ -21,7 +19,7 @@
 - What is Gazebo ? What is Rviz ? In what are they completly different tools ?
 - In the package ``` scara_cpe_gazebo ```  launch ``` gazebo_scara_playground.launch ```
 	- Gazebo is a bit "sensitive"... try once again if it fails (and try once more...)
-	- Look in the world file, and write down the (X,Y) coordinates of the colored cylinders 
+	- Look in the `.world` file, and write down (report) the (X,Y) coordinates of the colored cylinders 
 	- List the availables topics and try to "see" in Rviz as much as you can get from them. 
 	- Save the rviz workspace you just prepared in ``` scara_cpe_gazebo/config/sim.rviz ```
 	- In ``` scara_cpe_gazebo/launch ``` create ``` scara_gazebo_rviz.launch ```:
