@@ -116,9 +116,9 @@ Finally we can test:
 ### 3.4 Play with coins
 
 In ```scara_cpe_apps``` create the script ```moveCoins.py``` and write a program with the following sequence : 
-- Go to position A with invert kinematics
+- Move to position A with invert kinematics
 - Catch a coin
-- Go to position B with invert kinematics
+- Move to position B with invert kinematics
 - Release the coin
 
 
