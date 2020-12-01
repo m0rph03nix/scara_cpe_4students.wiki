@@ -29,6 +29,8 @@
 | ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/gazebo_at_start.png)  *View of Gazebo after launching gazebo_scara_playground.launch* |
 |:----------:|
 
+
+
 ### 1.3 ROS Actions and controllers
 - Read [the wiki page of actionlib](http://wiki.ros.org/actionlib) and sum up in a few lines what is a ROS action. Take also a glance to [this example](http://wiki.ros.org/dynamixel_controllers/Tutorials/Creatingdynamixelactionclient), more relevant for your application. 
 - List the availables topics and identify a ROS Action. 

@@ -42,4 +42,14 @@ ln -s ~/your_catkin_path/src/scara_cpe_4students/scara_cpe_gazebo/models/kinect_
     > Or you missed setup instructions [here](Home.md#set-up-configuration)
 
     > In both cases you might see this warning : `Controller Spawner couldn't find the expected controller_manager ROS interface` somewhere in the logs
+  
 
+
+# Real robot connection problem checkup
+
+## Motors :
+- USB2AX (dynamixel dongle) is ttyACM0 ?
+- Motor power supply is plugged, well wired, ON, and set to 12V ?
+
+## Electro-magnet
+- scara_cpe board USB is ttyUSB0 ?

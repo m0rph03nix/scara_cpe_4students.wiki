@@ -62,17 +62,22 @@ Note : The methods behind the button *Plan and Execute* are ```plan()``` and ```
 
 Let's create a new package (still beside the others) called ```scara_cpe_apps```. 
 
+#### 2.3.1 Predefined targets
+
 In a ```script/``` folder create the file ```moveit_test_named_target.py```
 In this python file, write a program with a class called ```moveit_test_named_target``` with the following instructions:
 - While the node is ON, move predefined targets to another : "straight" -> "right" -> "left" -> ...
 - Use the method set_named_target()
+  
+#### 2.3.2 Invert Kinematics
 
 In the ```script/``` folder create the file ```moveit_test_poses.py```
 In this python file, write a program with a class called ```moveit_test_poses``` with the following instructions:
 - While the node is ON, move from point B to D, from D to B, and so on...
 - Use set_pose_reference_frame() to give frame reference (e.g. 'base_link')
 - Try methods ```set_joint_value_target(Pose, True) ``` and ```set_pose_target(Pose) ``` 
-
+  
+#### 2.3.3 Cartesian Path
 
 In the ```script/``` folder create the file ```moveit_test_path.py```
 In this python file, write a program with a class called ```moveit_test_path``` with the following instructions:
@@ -85,6 +90,7 @@ In this python file, write a program with a class called ```moveit_test_path``` 
 <!--
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Desktop_computer_clipart_-_Yellow_theme.svg/1200px-Desktop_computer_clipart_-_Yellow_theme.svg.png" alt= "Computer" width=100>
 -->
-
+<!--
 <img src="images/material/wiring.png" alt= "Computer" width=600>
 <img src="images/material/arrow" alt= "Computer" width=100>
+-->

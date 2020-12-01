@@ -86,7 +86,7 @@ Beside the previous file, create a file named ```moveit_planning_real_robot.laun
     <arg name="load_robot_description" value="true" />
   </include>
 
-  <!-- We have a robot connected (simulated in gazebo), so publish its joint states -->
+  <!-- We have a robot connected, so publish its joint states -->
   <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher">
     <param name="/use_gui" value="false"/>
     <rosparam param="source_list">[/scara_cpe/joint_states]</rosparam>
@@ -106,7 +106,7 @@ Beside the previous file, create a file named ```moveit_planning_real_robot.laun
 ```
 
 Finally we can test:
-- Launch first the robot bringup : ```roslaunch scara_cpe_gazebo gazebo_scara_playground.launch``` 
+- Launch first the robot bringup : ```roslaunch scara_cpe_robot scara_cpe_bringup.launch``` 
 - Then launch MoveIt! : ```roslaunch scara_cpe_moveit moveit_planning_real_robot.launch```
 - Finally, run a test with one of your moveit program (PART2)  
 
