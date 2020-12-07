@@ -30,11 +30,12 @@ Replace (of course) `melodic` by your own ROS distro.
 cd ~/.gazebo/models/
 # Replace (of course) the path below with your own
 ln -s ~/your_catkin_path/src/scara_cpe_4students/scara_cpe_gazebo/models/kinect_ros/ .
-```
+```  
+  
+## For older ROS version
 
-## For older ROS version
+Use kinetic branch of the git repository  
 
-Use kinetic branch of the git repository
   
   
 # FAQ
