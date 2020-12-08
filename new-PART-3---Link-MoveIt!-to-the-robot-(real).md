@@ -76,7 +76,7 @@ Follow the instructions :
   ```yaml
   controller_manager_ns: 'scara_cpe'
   ```
-  juste avant
+  just before
   ```yaml
   controller_list:
   ```
