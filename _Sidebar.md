@@ -12,6 +12,6 @@ __4. Coming soon...__
     
 
   __[Tips](Tips)__  
-    - [Packages to install on your own Ubuntu setup](#packages-to-install-on-your-own-ubuntu-setup)  
-    - [Add symbolic link of gazebo models](#add-symbolic-link-of-gazebo-models-as-requested-here)  
-    - [FAQ](#faq)
+    - [Packages to install on your own Ubuntu setup](Tips#packages-to-install-on-your-own-ubuntu-setup)  
+    - [Add symbolic link of gazebo models](Tips#add-symbolic-link-of-gazebo-models-as-requested-here)  
+    - [FAQ](Tips#faq)
