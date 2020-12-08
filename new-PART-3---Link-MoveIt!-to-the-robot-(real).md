@@ -63,15 +63,20 @@ So launch again the setup assistant :
 
 ![ROS Controller](images/SetupAssist/8.png)
 
-- Add the default controller
-- Re-generate the package
+- Load files
+- Add the default controller but with name `scara_cpe_controller`
+- Re-generate the package (be shure every files are checked)
 
 
 #### 3.3.2 Link real robot controller and joint_state feedback
 
 Follow the instructions :
 
-- Check the generated content of ```ros_controllers.yaml``` in the folder ```config``` 
+- Check the generated content of ```ros_controllers.yaml``` in the folder ```config``` and add this line : 
+```yaml
+controller_manager_ns: 'scara_cpe'`
+```
+juste avant `controller_list:`
 - Check the generated content of ```scara_cpe_moveit_controller_manager.launch.xml```
 
 ```scara_cpe_moveit_controller_manager.launch.xml``` is called by ```trajectory_execution.launch.xml``` called itself by ```move_group.launch```
