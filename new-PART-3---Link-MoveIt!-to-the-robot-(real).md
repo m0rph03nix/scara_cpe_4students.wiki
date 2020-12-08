@@ -76,7 +76,10 @@ Follow the instructions :
   ```yaml
   controller_manager_ns: 'scara_cpe'
   ```
-  juste avant `controller_list:`
+  juste avant
+  ```yaml
+  controller_list:
+  ```
 - Check the generated content of ```scara_cpe_moveit_controller_manager.launch.xml```
 
 ```scara_cpe_moveit_controller_manager.launch.xml``` is called by ```trajectory_execution.launch.xml``` called itself by ```move_group.launch```
@@ -91,20 +94,9 @@ Beside the previous file, create a file named ```moveit_planning_real_robot.laun
     <arg name="load_robot_description" value="true" />
   </include>
 
-  <!-- We have a robot connected, so publish its joint states -->
-  <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher">
-    <param name="/use_gui" value="false"/>
-    <rosparam param="source_list">[/scara_cpe/joint_states]</rosparam>
-  </node>
-
   <!-- Run the main MoveIt executable -->
   <include file="$(find scara_cpe_moveit)/launch/move_group.launch">
     <arg name="publish_monitored_planning_scene" value="true" />
-  </include>
-
-  <!-- Run Rviz -->
-  <include file="$(find scara_cpe_moveit)/launch/moveit_rviz.launch">
-    <arg name="config" value="true"/>
   </include>
 
 </launch>
@@ -113,6 +105,8 @@ Beside the previous file, create a file named ```moveit_planning_real_robot.laun
 Finally we can test:
 - Launch first the robot bringup : ```roslaunch scara_cpe_robot scara_cpe_bringup.launch``` 
 - Then launch MoveIt! : ```roslaunch scara_cpe_moveit moveit_planning_real_robot.launch```
+- Add Motion Planning in Rviz (if not already done)
+- Drag "the blue ball" and click on "Plan and Execute"
 - Finally, run a test with one of your moveit program (PART2)  
 
 
