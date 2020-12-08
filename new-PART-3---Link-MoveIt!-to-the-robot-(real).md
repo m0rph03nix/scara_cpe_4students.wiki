@@ -72,11 +72,11 @@ So launch again the setup assistant :
 
 Follow the instructions :
 
-- Check the generated content of ```ros_controllers.yaml``` in the folder ```config``` and add this line : 
-```yaml
-controller_manager_ns: 'scara_cpe'`
-```
-juste avant `controller_list:`
+- Check the generated content of ```ros_controllers.yaml``` in the folder ```config``` and add this line :
+  ```yaml
+  controller_manager_ns: 'scara_cpe'
+  ```
+  juste avant `controller_list:`
 - Check the generated content of ```scara_cpe_moveit_controller_manager.launch.xml```
 
 ```scara_cpe_moveit_controller_manager.launch.xml``` is called by ```trajectory_execution.launch.xml``` called itself by ```move_group.launch```
