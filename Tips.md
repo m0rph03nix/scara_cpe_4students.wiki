@@ -25,6 +25,11 @@ Replace (of course) `melodic` by your own ROS distro.
  sudo apt-get install ros-melodic-serial
  ```
 
+ ## Package to git clone in your catkin workspace sources : 
+  ```shell
+  https://github.com/arebgun/dynamixel_motor
+  ```
+
  ## Add symbolic link of gazebo models (as requested [here](Home.md#set-up-configuration))
 
 ```shell
