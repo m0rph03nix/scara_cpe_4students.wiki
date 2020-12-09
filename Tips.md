@@ -22,6 +22,7 @@ Replace (of course) `melodic` by your own ROS distro.
  sudo apt-get install ros-melodic-joint-limits-interface 
  sudo apt-get install ros-melodic-transmission-interface
  sudo apt-get install ros-melodic-rqt-controller-manager 
+ sudo apt-get install ros-melodic-serial
  ```
 
  ## Add symbolic link of gazebo models (as requested [here](Home.md#set-up-configuration))
