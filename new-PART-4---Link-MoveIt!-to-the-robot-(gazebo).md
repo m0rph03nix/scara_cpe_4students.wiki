@@ -10,17 +10,16 @@ Let's connect to the simulated robot on gazebo. We will start by linking a ["rea
 ### 4.1 Link Gazebo controller and joint_state feedback
 
 Follow the instructions :
-- In your moveit package, create the file ```controllers.yaml``` in the folder ```config``` and fill it with the following content (I left a pair of obvious mistakes to keep you awake ^^) :
+- In your moveit package, find ```ros_controllers.yaml``` in the folder ```config``` and change it content with (I left a pair of obvious mistakes to keep you awake ^^) :
 ```yaml
-controller_manager_ns: ''
 controller_list:
 - name: scara_cpe/scara_cpe_controller
-    action_ns: follow_joint_trajectory
-    type: FollowJointTrajectory
-    default: true
-    joints:
-      - passe_1_joint
-      - mois_2_joint
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - passe_1_joint
+    - mois_2_joint
 ```
 
 

@@ -22,7 +22,7 @@ At the end of this section, you will move the real robot and its position will b
 
 Complete the file ```state_publisher_student.py``` in order to create your own joint state publisher. In brief : Read the name, position, effort and speed of each motor, and publish them on the ```/joint_states``` topic with the ```JointState``` type of ```sensor_msgs.msg```. In other words, translate the ```JointState``` type from ```dynamixel_msgs.msg``` in ```JointState``` type from ```sensor_msgs.msg```.
 
-Copy ```scara_cpe_gui.launch``` and rename it ```scara_cpe_bringup.launch```. Modify it as it follow : 
+Copy ```scara_cpe_gui.launch``` (package ```scara_cpe_description```)and rename it ```scara_cpe_bringup.launch``` (package ```scara_cpe_robot```). Modify it as it follow : 
 - Remove the GUI
 - Replace the standard joint state publisher by your own
 - include the 2 launch files for dynamixel motors
@@ -64,7 +64,7 @@ So launch again the setup assistant :
 ![ROS Controller](images/SetupAssist/8.png)
 
 - Load files
-- Add the default controller but with name `scara_cpe_controller`
+- Add the default controller but with name `scara_cpe_controller` (don't use the above image value)
 - Re-generate the package (be shure every files are checked)
 
 
@@ -72,14 +72,6 @@ So launch again the setup assistant :
 
 Follow the instructions :
 
-- Check the generated content of ```ros_controllers.yaml``` in the folder ```config``` and add this line :
-  ```yaml
-  controller_manager_ns: 'scara_cpe'
-  ```
-  just before
-  ```yaml
-  controller_list:
-  ```
 - Check the generated content of ```scara_cpe_moveit_controller_manager.launch.xml```
 
 ```scara_cpe_moveit_controller_manager.launch.xml``` is called by ```trajectory_execution.launch.xml``` called itself by ```move_group.launch```
