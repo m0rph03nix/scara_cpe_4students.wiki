@@ -1,6 +1,6 @@
 # Setup
 
-## Packages to install on your own Ubuntu setup
+## Packages to install on your own Ubuntu setup (or VM)
 On the top of a full-desktop ROS install, you have to install the packages listed below.  
 Replace (of course) `melodic` by your own ROS distro.
 
@@ -22,12 +22,14 @@ Replace (of course) `melodic` by your own ROS distro.
  sudo apt-get install ros-melodic-joint-limits-interface 
  sudo apt-get install ros-melodic-transmission-interface
  sudo apt-get install ros-melodic-rqt-controller-manager 
- sudo apt-get install ros-melodic-serial
+ sudo apt-get install ros-melodic-joint-state-publisher-gui
+ sudo apt-get install ros-melodic-serial # or git clone below
  ```
 
- ## Package to git clone in your catkin workspace sources : 
+ ## Package to git clone in your catkin workspace sources (even at CPE ): 
   ```shell
-  https://github.com/arebgun/dynamixel_motor
+  git clone https://github.com/arebgun/dynamixel_motor.git
+  git clone https://github.com/wjwwood/serial.git
   ```
 
  ## Add symbolic link of gazebo models (as requested [here](Home.md#set-up-configuration))
