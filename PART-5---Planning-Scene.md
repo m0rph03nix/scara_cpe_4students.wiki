@@ -1,4 +1,4 @@
-## PART 5 - Planning Scene  
+## PART 5 - Planning Scene with collision avoidance
 
 
 In ```scara_cpe_apps``` create the script ```moveCoinsPlanningScene.py``` and do this :  
