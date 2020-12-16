@@ -65,7 +65,7 @@ So launch again the setup assistant :
 
 - Load files
 - Add the default controller but with name `scara_cpe_controller` (don't use the above image value)
-- Re-generate the package (be shure every files are checked)
+- Re-generate the package (be sure every files are checked)
 
 
 #### 3.3.2 Link real robot controller and joint_state feedback
