@@ -9,7 +9,7 @@ __3. [Link MoveIt! to the robot (real)](new-PART-3---Link-MoveIt!-to-the-robot-(
 
 __4. [Link MoveIt! to the robot (gazebo)](new-PART-4---Link-MoveIt!-to-the-robot-(gazebo))__
 
-__5. Coming soon...__
+__5. [Planning Scene](PART-5---Planning-Scene)__
   
     
 
