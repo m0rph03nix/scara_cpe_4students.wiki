@@ -21,5 +21,5 @@ To do so, you will need the [Planning Scene](http://docs.ros.org/melodic/api/mov
 - After 5 seconds, clear the scene
 
 
-> :bulb: If your compputer is slow, `RRTstar` can be quite CPU-hungry, so you might get a timeout before finding the path through the obstacles. If you prefer, change `RRTstar` to `RRT` (Rapid Random Tree, teached in Mobile Robotics) with the setup_assistant of MoveIt (Planning Group). However the movement might not be smooth. Have a look to [this video](https://www.youtube.com/watch?v=Ob3BIJkQJEw) to know the difference. 
+> :bulb: `RRTstar` can be quite CPU-hungry, so if your computer is slow, you might get a timeout before finding the path through the obstacles. If you prefer, change `RRTstar` to `RRT` (Rapid Random Tree, teached in Mobile Robotics) with the setup_assistant of MoveIt (Planning Group). However the movement might not be smooth. Have a look to [this video](https://www.youtube.com/watch?v=Ob3BIJkQJEw) to know the difference. 
 
