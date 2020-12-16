@@ -22,24 +22,14 @@ controller_list:
     - mois_2_joint
 ```
 
+Explain the second line (`name: scara_cpe/scara_cpe_controller`)  
 
 
-Still in your moveit package, edit the empty file ```scara_cpe_moveit_controller_manager.launch.xml``` and fill it with the following content (just 1 little modification to do): 
-```xml
-<launch>
-
-  # Set the param that trajectory_execution_manager needs to find the controller plugin
-  <param name="moveit_controller_manager" value="moveit_simple_controller_manager/MoveItSimpleControllerManager"/>
-
-  # load controller_list
-  <rosparam file="$(find YOURROBOT_moveit)/config/controllers.yaml"/>
-
-</launch>
-```
-```scara_cpe_moveit_controller_manager.launch.xml``` is called by ```trajectory_execution.launch.xml``` called itself by ```move_group.launch```
+In your moveit package, ```scara_cpe_moveit_controller_manager.launch.xml``` loads ```ros_controllers.yaml```
+```scara_cpe_moveit_controller_manager.launch.xml``` is called by ```trajectory_execution.launch.xml```, called itself by ```move_group.launch```
 
 
-Beside the previous file, create a file named ```moveit_planning_gazebo.launch``` and fill it as it follows : 
+Beside the previous mentionned launch files, create a file named ```moveit_planning_gazebo.launch``` and fill it as it follows : 
 ```xml
 <launch>
 
@@ -59,19 +49,15 @@ Beside the previous file, create a file named ```moveit_planning_gazebo.launch``
     <arg name="publish_monitored_planning_scene" value="true" />
   </include>
 
-  <!-- Run Rviz -->
-  <include file="$(find scara_cpe_moveit)/launch/moveit_rviz.launch">
-    <arg name="config" value="true"/>
-  </include>
-
 </launch>
 ```
 
 
 Finally we can test:
-- Launch first gazebo : ```roslaunch scara_cpe_gazebo gazebo_scara_playground.launch``` 
+- Launch first gazebo : ```roslaunch scara_cpe_gazebo scara_gazebo_rviz.launch```, or ```moveit_planning_gazebo.launch``` + Rviz
 - Then launch MoveIt! : ```roslaunch scara_cpe_moveit moveit_planning_gazebo.launch```
-- Finally, run a test with one of your moveit program (PART2)
+- Finally, run a test with one of your moveit program (PART2 or PART3)
+
 
 
 
@@ -95,10 +81,10 @@ In ```scara_cpe_description/urdf/``` the controller is loaded in ```scara_cpe.ga
   <transmission name="tran1">
     <type>SimpleTransmission</type>
     <joint name="shoulder_1_joint">
-      <hardwareInterface>EffortJointInterface</hardwareInterface>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
     </joint>
     <actuator name="motor1">
-      <hardwareInterface>EffortJointInterface</hardwareInterface>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
       <mechanicalReduction>1</mechanicalReduction>
     </actuator>
   </transmission>
@@ -106,10 +92,10 @@ In ```scara_cpe_description/urdf/``` the controller is loaded in ```scara_cpe.ga
   <transmission name="tran2">
     <type>SimpleTransmission</type>
     <joint name="shoulder_2_joint">
-      <hardwareInterface>EffortJointInterface</hardwareInterface>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
     </joint>
     <actuator name="motor2">
-      <hardwareInterface>EffortJointInterface</hardwareInterface>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
       <mechanicalReduction>1</mechanicalReduction>
     </actuator>
   </transmission>  
@@ -163,62 +149,19 @@ In the folder ```world``` of your ```scara_cpe_gazebo``` package, the model is c
 
 From now on, you have got the kinect topics as if you where working with a real kinect camera. So now let's give to MoveIt! the point cloud from the kinect camera in gazebo.
 
-In the folder ```config``` of your ```scara_cpe_moveit``` package, create the file ```sensors.yaml```. Fill it in with this content (pay attention to change the point_cloud_topic path) : 
-```yaml
-sensors:
-  - sensor_plugin: occupancy_map_monitor/PointCloudOctomapUpdater
-    point_cloud_topic: <pointCloudTopicName> # <pointCloudTopicName> must be replace by the point could topic path (name)
-    max_range: 1.2
-    point_subsample: 1
-    padding_offset: 0.1
-    padding_scale: 1.0
-    filtered_cloud_topic: filtered_cloud
-```
+Reload the setup assistant from the package ```scara_cpe_moveit``` and fill in the "3D Perception" section with the following instructions :
+- find the "Point Cloud Topic" field content thanks to the explanation above
+- others fields equal to those in the screenshot
+  ![3D perception](images/SetupAssist/10.png)
+- Re-generate the package, except ```ros_controllers.yaml```
+  ![Regenerate](images/SetupAssist/12gazebo.png)
 
-In the folder ```launch``` of your ```scara_cpe_moveit``` package, open the file ```sensor_manager.launch.xml``` and fill it in with this content : 
-```xml
-<launch>
-
-  # This file makes it easy to include the settings for sensor managers 
-
-  # Sensor configuration files
-  <rosparam command="load" file="$(find scara_cpe_moveit)/config/sensors.yaml" />
-
-  # Params for the octomap monitor
-  <param name="octomap_frame" type="string" value="map" />
-  <param name="octomap_resolution" type="double" value="0.025" />
-  <param name="max_range" type="double" value="1.0" />
-
-  # Load the robot specific sensor manager; this sets the moveit_sensor_manager ROS parameter
-  <arg name="moveit_sensor_manager" default="scara_cpe" />
-  <include file="$(find scara_cpe_moveit)/launch/$(arg moveit_sensor_manager)_moveit_sensor_manager.launch.xml" />
-  
-</launch>
-```
-
-Alternative ! In place of the previous step you can also fill the empty file ```scara_cpe_moveit_sensor_manager.launch.xml``` (as it is called by the previous file) with this content : 
-
-```xml
-<launch>
-
-  # This file makes it easy to include the settings for sensor managers 
-
-  # Sensor configuration files
-  <rosparam command="load" file="$(find scara_cpe_moveit)/config/sensors.yaml" />
-
-  # Params for the octomap monitor
-  <param name="octomap_frame" type="string" value="map" />
-  <param name="octomap_resolution" type="double" value="0.025" />
-  <param name="max_range" type="double" value="1.0" />
-
-</launch>
-```
 
 Finally we can test:
-- Launch first gazebo : ```roslaunch scara_cpe_gazebo gazebo_scara_playground.launch``` 
+- Launch first gazebo : ```roslaunch scara_cpe_gazebo scara_gazebo_rviz.launch```, or ```moveit_planning_gazebo.launch``` + Rviz
 - Then launch MoveIt! : ```roslaunch scara_cpe_moveit moveit_planning_gazebo.launch```
 - In gazezo, add a default box in the field of view of the kinect
 
 
-Comment what you observe. Is the robot arm considered as an obstacle ? Can we see the purple cylinder obstacle ? With a more appropriate environment setting, what is the necessary strategy to avoid obstacles ? 
+Comment what you observe. Is the robot arm considered as an obstacle ? Can we see the purple cylinder obstacle ? What about the box ? With a more appropriate environment setting, what is the necessary strategy to avoid obstacles ? 
 

@@ -7,9 +7,7 @@ __2. [Motion Planning with MoveIt!](new-PART-2---Simple-Motion-Planning-with-Mov
 
 __3. [Link MoveIt! to the robot (real)](new-PART-3---Link-MoveIt!-to-the-robot-(real))__
 
-__4. Coming soon...__
-
-<!--__4. [Link MoveIt! to the robot (gazebo)](new-PART-4---Link-MoveIt!-to-the-robot-(gazebo))__-->
+__4. [Link MoveIt! to the robot (gazebo)](new-PART-4---Link-MoveIt!-to-the-robot-(gazebo))__
 
 __5. Coming soon...__
   
