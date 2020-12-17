@@ -23,3 +23,6 @@ To do so, you will need the [Planning Scene](http://docs.ros.org/melodic/api/mov
 
 > :bulb: `RRTstar` can be quite CPU-hungry, so if your computer is slow, you might get a timeout before finding the path through the obstacles. If you prefer, change `RRTstar` to `RRT` (Rapid Random Tree, teached in Mobile Robotics) with the setup_assistant of MoveIt (Planning Group). However the movement might not be smooth. Have a look to [this video](https://www.youtube.com/watch?v=Ob3BIJkQJEw) to know the difference. 
 
+Maybe have you seen the electro-magnet touching the cylinder obstacle. In Rviz, click on this check box `MotionPlanning`->`Scene Robot`->`Show Robot Collision` and explain why a slight collision might appear.  
+
+In `scara_cpe_moveit`, modify values in kinematics.yaml, test, and explain the pros and cons to consider in the fine tuning.
