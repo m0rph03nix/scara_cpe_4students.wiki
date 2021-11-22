@@ -83,7 +83,7 @@ In the ```script/``` folder create the file ```moveit_test_path.py```
 In this python file, write a program with a class called ```moveit_test_path``` with the following instructions:
 - Move to another position than "straight" with set_named_target() or set_joint_value_target()
 - While the node is ON, move from point B to D, from D to B, and so on...
-- Use the method ```compute_cartesian_path()  
+- Use the method ```compute_cartesian_path()```
 
 
 

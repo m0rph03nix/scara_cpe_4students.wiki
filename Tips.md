@@ -5,6 +5,7 @@ On the top of a full-desktop ROS install, you have to install the packages liste
 Replace (of course) `melodic` by your own ROS distro.
 
 ```shell
+ sudo apt-get install ros-melodic-moveit
  sudo apt-get install ros-melodic-controller-manager
  sudo apt-get install ros-melodic-controller-interface 
  sudo apt-get install ros-melodic-effort-controllers
@@ -23,13 +24,11 @@ Replace (of course) `melodic` by your own ROS distro.
  sudo apt-get install ros-melodic-transmission-interface
  sudo apt-get install ros-melodic-rqt-controller-manager 
  sudo apt-get install ros-melodic-joint-state-publisher-gui
+ sudo apt-get install ros-melodic-joint-trajectory-controller
+
  sudo apt-get install ros-melodic-serial # or git clone below
  ```  
 
-and I missed that one...
-```shell
-sudo apt-get install ros-melodic-joint-trajectory-controller
-```
 
  ## Package to git clone in your catkin workspace sources (even at CPE ): 
   ```shell
