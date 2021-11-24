@@ -40,7 +40,7 @@ Replace (of course) `melodic` by your own ROS distro.
   ```
  
 
- ## Add symbolic link of gazebo models (as requested [here](Home.md#set-up-configuration))
+ ## Add symbolic link of gazebo models (as requested [here](https://github.com/m0rph03nix/scara_cpe_4students/wiki/Home.md#set-up-configuration))
 
 ```shell
 cd ~/.gazebo/models/
