@@ -26,15 +26,19 @@ Replace (of course) `melodic` by your own ROS distro.
  sudo apt-get install ros-melodic-joint-state-publisher-gui
  sudo apt-get install ros-melodic-joint-trajectory-controller
 
- sudo apt-get install ros-melodic-serial # or git clone below
  ```  
 
 
- ## Package to git clone in your catkin workspace sources (even at CPE ): 
+ ## Package to git clone in your catkin workspace sources (**EVEN at CPE** ): 
   ```shell
   git clone https://github.com/arebgun/dynamixel_motor.git
-  git clone https://github.com/wjwwood/serial.git
+  ```  
+
+ ## Package to git clone in your catkin workspace sources (**EVEN at CPE** ): 
+  ```shell
+  pip install pyserial # Add --user if it doesn't work
   ```
+ 
 
  ## Add symbolic link of gazebo models (as requested [here](Home.md#set-up-configuration))
 
