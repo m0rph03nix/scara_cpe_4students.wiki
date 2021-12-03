@@ -32,6 +32,7 @@ Replace (of course) `melodic` by your own ROS distro.
  ## Package to git clone in your catkin workspace sources (**EVEN at CPE** ): 
   ```shell
   git clone https://github.com/arebgun/dynamixel_motor.git
+  git clone https://github.com/wjwwood/serial.git
   ```  
 
  ## Package to git clone in your catkin workspace sources (**EVEN at CPE** ): 
