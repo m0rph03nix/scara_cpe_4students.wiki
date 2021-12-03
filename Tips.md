@@ -57,6 +57,10 @@ Use kinetic branch of the git repository
   
 # FAQ
 
+
+- Gazebo log the following error : "Error in REST request"
+    > Google it or [click here](https://answers.gazebosim.org//question/25030/gazebo-error-restcc205-error-in-rest-request/)
+
 - Robot looks well in Gazebo but seems to be messed up in Rviz 
   
     > Either a package is missing (check [here](#packages-to-install-on-your-own-ubuntu-setup))  
