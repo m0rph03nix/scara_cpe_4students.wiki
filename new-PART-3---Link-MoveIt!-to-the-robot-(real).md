@@ -1,4 +1,4 @@
-## PART 3 - Link MoveIt! to the robot (real) 
+## PART 3 - Link MoveIt! to the robot (real)  
 
 Let's drive the real robot, and then link it to MoveIt!
 
@@ -42,7 +42,7 @@ In the package ```scara_cpe_robot```, the node ```emagnet_student``` manages the
 
 
 Add your new node to ```scara_cpe_bringup.launch``` and test : 
-- Listen to `/detect_metal` . Place and remove coins and observe
+- Listen to `/detect_metal` . Place and remove coins and observe 
 - With the other topic try to catch a coin and release it
 
 You can notice it takes time for the electromagnet to catch and especially to release the coin.
