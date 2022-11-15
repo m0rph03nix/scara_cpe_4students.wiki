@@ -44,7 +44,7 @@ Replace (of course) `melodic` by your own ROS distro.
  ## Add symbolic link of gazebo models (as requested [here](https://github.com/m0rph03nix/scara_cpe_4students/wiki/Home#set-up-configuration))
 
 ```shell
-cd ~/.gazebo/models/
+cd ~/.gazebo/models/ # If 'models' folder does not exist... create it 
 # Replace (of course) the path below with your own
 ln -s ~/your_catkin_path/src/scara_cpe_4students/scara_cpe_gazebo/models/kinect_ros/ .
 ```  
