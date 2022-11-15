@@ -4,7 +4,6 @@
 Read this :
 - [MoveIt Concept](https://moveit.ros.org/documentation/concepts) 
 - [KDL Kinematics solver limitation](https://answers.ros.org/question/152591/kdl-kinematics-solver-limitations/)
-- ["Writing an Inverse Kinematics Solver for ROS"](https://medium.com/careers-nymble/writing-an-inverse-kinematics-solver-for-ros-17b90c8677b5)
 
 What are the limitations of the default solver ? 
 
