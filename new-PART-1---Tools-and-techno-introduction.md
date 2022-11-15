@@ -8,7 +8,7 @@
 		 - What is xacro ? Check how it's used in the urdf file ```scara_cpe_description/urdf/scara_cpe.xacro```
 	 - Check the URDF (xacro) file(s) :
 		 - What's the joints name ?
-		 - What's the exact distance between base_link and the effector (TF) when the arm is straight ?
+		 - What's the Y-distance between base_link and the effector when the arm is straight ? Use TF tools
 
 
 | ![scara_gazebo](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/Rviz_scara_gui.png)  *View of Rviz + the GUI after launching scara_cpe_gui.launch* |
