@@ -35,7 +35,7 @@ Replace (of course) `melodic` by your own ROS distro.
   git clone https://github.com/wjwwood/serial.git
   ```  
 
- ## Package to git clone in your catkin workspace sources (**EVEN at CPE** ): 
+ ## Python package to install (**Maybe EVEN at CPE** ): 
   ```shell
   pip install pyserial # Add --user if it doesn't work
   ```
