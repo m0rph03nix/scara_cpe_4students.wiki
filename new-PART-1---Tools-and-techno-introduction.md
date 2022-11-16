@@ -15,6 +15,7 @@
 |:----------:|
 
 ### 1.2 GAZEBO simulation and Rviz vizualisation
+Before all, check you did the [set up configuration](https://github.com/m0rph03nix/scara_cpe_4students/wiki#set-up-configuration) in the Home Page
 - Kill previous nodes
 - What is Gazebo ? What is Rviz ? In what are they completly different tools ?
 - In the package ``` scara_cpe_gazebo ```  launch ``` gazebo_scara_playground.launch ```
