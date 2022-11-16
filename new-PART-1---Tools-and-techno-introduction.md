@@ -40,7 +40,7 @@
 	- Name of the file : ``` gazebo_trajectory_action_client_test.py``` 
 	- Check that the robot moves well in Gazebo
 
-### 1.4 Kinematics
+### 1.4 Kinematics (ask the teacher if you can skip it)
 - Still in ```scara_cpe_kinematics/script``` , create the file ```ik_service_action_client.py```:
 	- Copy/paste your code from ``` gazebo_trajectory_action_client_test.py``` 
 	- Add in your code the invert kinematics algorithme you calculated in the preparation of the practical work of "Modélisation des robots". So from (X, Y) in inputs, calculate 
