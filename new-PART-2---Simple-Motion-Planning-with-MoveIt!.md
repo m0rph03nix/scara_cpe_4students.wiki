@@ -71,18 +71,19 @@ In this python file, write a program with a class called ```moveit_test_named_ta
 #### 2.3.2 Invert Kinematics
 
 In the ```script/``` folder create the file ```moveit_test_poses.py```
-In this python file, write a program with a class called ```moveit_test_poses``` with the following instructions:
-- While the node is ON, move from point B to D, from D to B, and so on...
-- Use set_pose_reference_frame() to give frame reference (e.g. 'base_link')
-- Try methods ```set_joint_value_target(Pose, True) ``` and ```set_pose_target(Pose) ``` 
+In this python file, write a program with a class called ```moveit_test_poses``` as it follows : While the node is ON, move from point B to D, from D to B, and so on..
+
+- Use first ```set_pose_target(Pose)``` ? Does it work ? A pose  contains an orientation... do we have enough DoF to set an orientation in addition to X-Y coordinates ? look at the [moveit_commander API](http://docs.ros.org/en/noetic/api/moveit_commander/html/classmoveit__commander_1_1move__group_1_1MoveGroupCommander.html) to add a tolerance on orientation (you can set 2*pi). 
+- Let's use another method (comment the lines out of the previous dash) : ```set_position_target(Pose) ``` 
+- Try methods ```set_joint_value_target(Pose, True) (comment the lines out of the previous dash). Explain from the API documentation how it is used and how it is different from ```set_pose_target(Pose) ```
+> :bulb: Be sure to check the Z-value between your reference frame (default "/world") and your effector link ("/end_link"). You can use set_pose_reference_frame() to set another frame reference (e.g. 'base_link'). Anyway, if Z is wrong, no path will be found by the solver !
   
 #### 2.3.3 Cartesian Path
 
 In the ```script/``` folder create the file ```moveit_test_path.py```
 In this python file, write a program with a class called ```moveit_test_path``` with the following instructions:
-- Move to another position than "straight" with set_named_target() or set_joint_value_target()
-- While the node is ON, move from point B to D, from D to B, and so on...
-- Use the method ```compute_cartesian_path()```
+- Move to another position than "straight" with the method of your choice
+- While the node is ON, move from point B to D, from D to B, and so on, with the method ```compute_cartesian_path()```
 
 
 
