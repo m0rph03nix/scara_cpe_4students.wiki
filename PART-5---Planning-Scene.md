@@ -12,6 +12,8 @@ To do so, you will need the [Planning Scene](http://docs.ros.org/melodic/api/mov
   add_cylinder(name, pose, height, radius)
   ```  
 
+> :bulb: In order to avoid bugs, add a 3 seconds delay between the scene initialisation and the moment you add elements to it.
+
 - Let consider a place `E` matching with the arm in the "straight" position
 - Move the coins with the following sequence :
   - C --> E
