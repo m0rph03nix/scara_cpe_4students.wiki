@@ -5,7 +5,7 @@ Voici ce que tu vas apprendre :
 - Utiliser ce modèle dans un simulateur
 - Utiliser ce modèle en cohérence avec un robot réel
 - Déplacer ce robot (avec Moveit) en fonction de ses limites et des limites de son environnement.
-- Créer des abstractions (avec ros2_control) entre des algo (e.g. differential_drive) et des actionneurs (e.g. moteurs X branchés sur une carte Y)
+- Créer des abstractions (avec ros2_control) entre des algos (e.g. differential_drive) et des actionneurs (e.g. moteurs X branchés sur une carte Y)
  
 Tu trouveras un menu sur ta droite :point_right: 
 
