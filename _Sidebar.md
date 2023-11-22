@@ -1,13 +1,15 @@
   
 
 # Intro
-  __[Home](Instructions)__
+  __[Home](Home)__  
+
+  __[Instructions](Instructions)__
 
 
 # TP
-__1. [Activités préliminaires](prelims)__
+__1. [Activités préliminaires (TF, URDF)](prelims)__
 
-__2. [Créer mon propre robot]()__
+__2. [Créer mon propre robot](my_robot)__
 
 __3. [Usage de Moveit! pour les bras]()__
 

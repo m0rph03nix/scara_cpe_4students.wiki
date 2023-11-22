@@ -49,7 +49,7 @@ Markdown est un langage de balisage léger, idéal pour rédiger des documents c
 ```
 ````
 
-## Intégration graphiques
+## Intégration de graphiques
 ````bash
 ```mermaid
 flowchart TD
@@ -68,6 +68,9 @@ flowchart TD
     D --> B
     B ---->|No| E[End]
 ```
+
+Pour plus de détails et de possibilités, voir [ici](https://mermaid.js.org/intro/)
+
 
 ## Ajouter des emoji :blush: 
 [Liste des emoji](https://gist.github.com/rxaviers/7360908)
