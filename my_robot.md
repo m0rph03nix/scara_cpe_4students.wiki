@@ -2,9 +2,9 @@
 ~4-8h
 
 
-Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot doit être simple et réalisable... alors ne vous emballez pas trop !
+Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot doit être simple et réalisable... alors ne vous emballez pas trop ! Aussi, il faut lire tout ce qui suis avant de commencer.
 
-Voici quelques exigences :
+## Voici quelques exigences :
 
 - Contraintes sur le robot
 
@@ -14,22 +14,32 @@ Voici quelques exigences :
 
     - :muscle: Le bras aura au moins 2 joints (R)
 
-    - 
+
+    - :art: Dois contenir des éléments visuels géométriques et au moins un fichier mesh (stl, obj, ...). Voir sites d'impression 3D comme [thingiverse](https://www.thingiverse.com/)
+
+
 
 - Contraintes d’organisation du code et des fichiers :
 
-    - :computer: dans votre dossier `my_robot` le  paquet `<nom du robot>_description` avec `ros2 pkg create`. Dans ce paquet créez un dossier `urdf`
+    - :computer: dans votre dossier `my_robot` le  paquet `<nom du robot>_description` avec `ros2 pkg create` (+ options...). Dans ce paquet créez un dossier `urdf`
     
-    - :bookmark_tabs: Découpez votre URDF en plusieurs fichiers tel que décrit plus loin (vous pouvez toutefois commencer par une version de test en un fichier)
+    - :bookmark_tabs: Découpez votre URDF en plusieurs fichiers tel que [décrit plus loin](#détails-des-fichiers-urdf) (vous pouvez toutefois commencer par une version de test en un fichier)
 
-    - Dans votre paquet `<nom du robot>_description` ajoutez un dossier `launch`et créez-y un fichier `display.launch.py` que vous compléterez dans l'objectif d'afficher votre URDF sous Rviz. Pour cela, vous ajouterez également à votre paquet `<nom du robot>_description`, un dossier `config` contenant un fichier `<nom du robot>.rviz`. Ce dernier sera chargé par `display.launch.py`.
-
-
+    - :memo: Dans votre paquet `<nom du robot>_description` ajoutez un dossier `launch`et créez-y un fichier `display.launch.py` que vous compléterez dans l'objectif d'afficher votre URDF sous Rviz. Pour cela, vous ajouterez également à votre paquet `<nom du robot>_description`, un dossier `config` contenant un fichier `<nom du robot>.rviz`. Ce dernier sera chargé par `display.launch.py`.
 
 
 
-# T
+## Détails des fichiers URDF
 
-```bash 
-ros2 launch urdf_tutorial display.launch.py model:=/path/to/your/file/my_robot.urdf
+```yaml
+├── urdf
+│   ├── arm.gazebo.xacro            # Contient les 'couleurs' et 'plugins' du bras pour Gazebo
+│   ├── arm.xacro                   # Contient le bras seul (sans link nommé `base_link`)
+│   ├── arm_standalone.xacro        # Appelle arm.xacro en le liant à `base_link`communes 
+│   ├── common_macros.xacro         # Contient la définition des macros  
+│   ├── common_properties.xacro     # Contient la définition des couleurs ou autre définitions
+│   ├── mobile_base.gazebo.xacro    # Contient les 'couleurs' et 'plugins' de la base pour Gazebo
+│   ├── mobile_base.xacro           # Contient la base mobile seule
+│   ├── <nom du robot>.xacro        # Inclusion de tous les éléments du robot + joint de liaison de la base au bras
+
 ```
