@@ -1,10 +1,11 @@
 # Utilisation de Markdown pour les Rapports Techniques
 
 ## Introduction
-Markdown est un langage de balisage léger, idéal pour rédiger des documents contenant du code, comme des rapports techniques.
+Markdown est un langage de balisage léger, idéal pour rédiger des documents contenant du code, comme des rapports techniques.  
 
-## Mise en forme 
-````bash
+## Mise en forme  
+
+```bash
 # Titre 
 ## Sous titre
 - Point A
