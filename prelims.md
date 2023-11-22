@@ -1,5 +1,5 @@
 # Activités préliminaires
-~2-4h
+~4h
 
 ## Tuto TF (TF2)
 

@@ -1,5 +1,5 @@
 # Créer mon propre robot
-~4-8h
+~8h
 
 
 Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot doit être simple et réalisable... alors ne vous emballez pas trop ! Aussi, il faut lire tout ce qui suis avant de commencer.
