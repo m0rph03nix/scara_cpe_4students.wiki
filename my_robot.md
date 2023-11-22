@@ -43,3 +43,17 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 │   ├── <nom du robot>.xacro        # Inclusion de tous les éléments du robot + joint de liaison de la base au bras
 
 ```
+
+## Tâches
+- [ ] Trouver un nom
+- [ ] Créer le paquet
+- [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch urdf_tutorial display.launch.py model:=/path/to/file.urdf`
+- [ ] Créez le launchfile qui puisse "lancer" l'urdf (Rviz lancé séparément )
+- [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`)au fichier launch
+- [ ] Veillez à renseigner votre paquet de ces nouveaux fichier (cf [Contenus des paquets ROS](Help_Packages))
+- [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile et testez
+- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici] (#détails-des-fichiers-urdf) (sans gazebo pour l'instant)
+- [ ] Ajoutez `mobile_base.gazebo.xacro` et complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (mass, inertia, ...)
+- [ ] ...
+:heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES 
+
