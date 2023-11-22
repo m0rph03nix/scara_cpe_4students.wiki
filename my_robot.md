@@ -44,8 +44,8 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 
 ```
 
-## Tâches
-- [ ] Trouver un nom
+## Tâches :pencil2:
+- [ ] Trouver un nom à ton robot :blush:
 - [ ] Créer le paquet
 - [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 - [ ] Créez le launchfile qui puisse "lancer" l'urdf (Rviz lancé séparément )
