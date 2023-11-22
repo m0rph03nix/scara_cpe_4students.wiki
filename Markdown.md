@@ -10,25 +10,25 @@ Markdown est un langage de balisage léger, idéal pour rédiger des documents c
 - Point A
 - Point B 
 - Point C
-`[Mon super lien](url du lien)``
+- [Mon super lien](url du lien)
 ## Sous titre 2
 - [] Tâche à réaliser
 - [x] Tâche effectuée
 ````
-<div style="border: 1px solid; margin: 10px;">
+<kbd>
 
 # Titre 
 ## Sous titre
 - Point A
 - Point B 
 - Point C
-- [Mon super lien](url du lien)
+- [Mon super lien](url_du_lien)
 
 ## Tâches   
 - [ ] Tâche à réaliser
 - [x] Tâche effectuée
 
-</div>
+</kbd>
 
 ## Ajout de Captures d'Écran
 `![Alt text](url_de_l'image)`pour insérez des captures d'écran afin d’illustrer les résultats.
