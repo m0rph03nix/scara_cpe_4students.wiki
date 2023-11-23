@@ -9,9 +9,11 @@
 # TP
 __1. [Activités préliminaires (TF, URDF)](prelims)__
 
-__2. [Créer mon propre robot (URDF)](my_robot)__
+__2.a. [Créer mon propre robot (URDF)](my_robot)__
 
-__3. [Usage de Moveit! pour les bras (Gaze)]()__
+__2.b. [Créer mon propre robot (Gazebo)](my_robot_gazebo)__
+
+__3. [Usage de Moveit! pour les bras]()__
 
 __4. [Gérer les contrôleurs et les interfaces]()__
 
