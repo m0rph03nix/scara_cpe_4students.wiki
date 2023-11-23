@@ -1,5 +1,5 @@
 # Créer mon propre robot
-~8h
+~4h
 
 
 Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot doit être simple et réalisable... alors ne vous emballez pas trop ! Aussi, il faut lire tout ce qui suis avant de commencer.
@@ -36,8 +36,7 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 │   ├── arm.gazebo.xacro            # Contient les 'couleurs' et 'plugins' du bras pour Gazebo
 │   ├── arm.xacro                   # Contient le bras seul (sans link nommé `base_link`)
 │   ├── arm_standalone.xacro        # Appelle arm.xacro en le liant à `base_link`communes 
-│   ├── common_macros.xacro         # Contient la définition des macros  
-│   ├── common_properties.xacro     # Contient la définition des couleurs ou autre définitions
+│   ├── common.xacro                # Contient la définition des couleurs et macros  
 │   ├── mobile_base.gazebo.xacro    # Contient les 'couleurs' et 'plugins' de la base pour Gazebo
 │   ├── mobile_base.xacro           # Contient la base mobile seule
 │   ├── <nom du robot>.xacro        # Inclusion de tous les éléments du robot + joint de liaison de la base au bras
@@ -46,14 +45,30 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 
 ## Tâches :pencil2:
 - [ ] Trouver un nom à ton robot :blush:
+
 - [ ] Créer le paquet
-- [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch urdf_tutorial display.launch.py model:=/path/to/file.urdf`
-- [ ] Créez le launchfile qui puisse "lancer" l'urdf (Rviz lancé séparément )
+
+- [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch 
+urdf_tutorial display.launch.py model:=/path/to/file.urdf`
+
+- [ ] Créez le launchfile qui puisse "lancer" l'urdf (Rviz lancé séparément )  
+
 - [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`)au fichier launch
+
 - [ ] Veillez à renseigner votre paquet de ces nouveaux fichier (cf [Contenus des paquets ROS](Help_Packages))
-- [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile et testez
+
+- [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
+
 - [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici] (#détails-des-fichiers-urdf) (sans gazebo pour l'instant)
-- [ ] Ajoutez `mobile_base.gazebo.xacro` et complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (mass, inertia, ...)
-- [ ] ...
-:heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES 
+
+- [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
+    - [ ] `<collision>`. Then display the collision in rviz 
+    - [ ] `<inertial>`. You can write macros (in `common.xacro`) for the common shapes you use. Check [here](https://en.wikipedia.org/wiki/List_of_moments_of_inertia#List_of_3D_inertia_tensors) the `<inertia>` sub tag.
+
+
+Avant de passer à la [suite](my_robot_gazebo), n'oubliez pas de mettre des vues de votre robot (visual, collision, ...) dans votre compte-rendu.
+
+
+
+
 
