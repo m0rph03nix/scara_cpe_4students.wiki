@@ -51,7 +51,7 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 - [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch 
 urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
-- [ ] Créez le launchfile qui puisse "lancer" l'urdf (Rviz lancé séparément )  
+- [ ] Créez le launchfile qui puisse charger le model urdf avec `robot_state_publisher` (cf [tuto](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Using-URDF-with-Robot-State-Publisher.html#create-a-launch-file)) (Rviz lancé séparément )  
 
 - [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`)au fichier launch
 
@@ -59,7 +59,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
 - [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
 
-- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici] (#détails-des-fichiers-urdf) (sans gazebo pour l'instant)
+- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant)
 
 - [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
     - [ ] `<collision>`. Then display the collision in rviz 
