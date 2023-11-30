@@ -51,7 +51,7 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 - [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch 
 urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
-- [ ] Créez le launchfile qui puisse charger le model urdf avec `robot_state_publisher` (cf [tuto](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Using-URDF-with-Robot-State-Publisher.html#create-a-launch-file)) (Rviz lancé séparément )  
+- [ ] Créez le launchfile qui puisse charger le model urdf avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
 
 - [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`)au fichier launch
 
