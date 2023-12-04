@@ -51,3 +51,28 @@ Exemple dans son contexte :
 
     ])    
 ```
+
+
+## Inclure des fichiers xacro
+
+- fichier `mon_robot.xacro` :  
+
+
+    ```xml
+    <?xml version="1.0"?>
+    <robot name="mon_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+        <xacro:include filename="arm.gazebo.xacro" />    
+        <xacro:include filename="arm.xacro" />
+        <xacro:include filename="common.xacro" />
+        <xacro:include filename="mobile_base.gazebo.xacro" />    
+        <xacro:include filename="mobile_base.xacro" />
+
+        <joint name="mobile_base_arm_joint" type="fixed">
+            <parent link="base_link" />
+            <child link="arm_base_link" />
+            <origin xyz="0.4 0 ${base_height}" rpy="0 0 0" />
+        </joint>
+
+    </robot>
+    ```
