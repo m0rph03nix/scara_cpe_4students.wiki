@@ -25,7 +25,7 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
     
     - :bookmark_tabs: Découpez votre URDF en plusieurs fichiers tel que [décrit plus loin](#détails-des-fichiers-urdf) (vous pouvez toutefois commencer par une version de test en un fichier)
 
-    - :memo: Dans votre paquet `<nom du robot>_description` ajoutez un dossier `launch`et créez-y un fichier `mobile_base.launch.py` que vous compléterez dans l'objectif d'afficher votre URDF sous Rviz. Pour cela, vous ajouterez également à votre paquet `<nom du robot>_description`, un dossier `config` contenant un fichier `<nom du robot>.rviz`. Ce dernier sera chargé par `mobile_base.launch.py`. Suivra, les fichiers `arm_standalone.launch.py` et `<nom du robot>.launch.py`
+    - :memo: Dans votre paquet `<nom du robot>_description` ajoutez un dossier `launch`et créez-y un fichier `mobile_base.launch.py` que vous compléterez dans l'objectif d'afficher votre URDF sous Rviz. Pour cela, vous ajouterez également à votre paquet `<nom du robot>_description`, un dossier `config` contenant un fichier `<nom du robot>.rviz`. Ce dernier sera chargé par `mobile_base.launch.py`. Suivra, selon le même principe, les fichiers `arm_standalone.launch.py` et `<nom du robot>.launch.py`.  
 
 
 
