@@ -8,7 +8,7 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 
 - Contraintes sur le robot
 
-    - :santa: Trouvez lui un petit nom (sans accents et pas trop long). On s'en servira pour nommer les paquets  
+    - :santa: Trouvez lui un petit nom (sans accents ni majuscules, et pas trop long). On s'en servira pour nommer les paquets  
 
     - :car: La base mobile fonctionnera en "differential drive", comme un turtlebot  
 
@@ -59,7 +59,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
 - [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
 
-- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant). Passer à xacro nécessite aussi de [modifier votre launchfile](Help_Robot_Model)).  
+- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant). Passer à xacro nécessite aussi de [modifier votre launchfile](Help_Robot_Model).  
 
 - [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
     - [ ] `<collision>`. Then display the collision in rviz 
