@@ -33,3 +33,8 @@ data_files=[
   (os.path.join('share', package_name), glob('urdf/*')),
 ],
 ```
+
+
+## Fichiers Launch
+
+[Bonne référence sur le sujet](https://roboticscasual.com/tutorial-ros2-launch-files-all-you-need-to-know/)  

@@ -51,9 +51,9 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 - [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch 
 urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
-- [ ] Créez le launchfile qui puisse charger le model urdf avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
+- [ ] Créez le launchfile `mobile_base.launch.py` qui puisse charger le model urdf avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
 
-- [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`)au fichier launch
+- [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`) au fichier launch
 
 - [ ] Veillez à renseigner votre paquet de ces nouveaux fichier (cf [Contenus des paquets ROS](Help_Packages))
 
@@ -65,6 +65,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
     - [ ] `<collision>`. Then display the collision in rviz 
     - [ ] `<inertial>`. You can write macros (in `common.xacro`) for the common shapes you use. Check [here](https://en.wikipedia.org/wiki/List_of_moments_of_inertia#List_of_3D_inertia_tensors) the `<inertia>` sub tag.
 
+- [ ] Ajoutez à `mobile_base.xacro` un link `base_footprint` qui soit la projection au sol de `base_link`. Exemple [ici](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/)
 
 Avant de passer à la [suite](my_robot_gazebo), n'oubliez pas de mettre des vues de votre robot (visual, collision, ...) dans votre compte-rendu.
 

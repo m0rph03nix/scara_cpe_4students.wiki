@@ -1,6 +1,8 @@
 # Créer mon propre robot (partie 2 - Gazebo)
 ~4h
 
+## Intro
+
 A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 - Le lancer dans gazebo
 - Compléter le(s) fichier(s) `*.gazebo.xacro` afin de :
@@ -10,20 +12,22 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
         - Coefficients de friction
 
 
-## Plugins Gazebo
+## Aide
 
-```xml
-
-```
+[C'est par ici](Help_Gazebo_Plugins)
 
 ## Tâches :pencil2:
 
 ### Lancement de la base sous Gazebo
 
+- [ ] Créez un "monde" sous Gazebo. Amusez-vous mais ne chargez pas trop. Ne mettez rien au centre pour pouvoir accueillir le robot. Tapez `gazebo` dans votre terminal, puis laissez-vous inspirer par l'image ci-dessous avant d'enregistrer votre config dans un fichier `world` à mettre dans votre paquet :  
+ 
+    ![gazebo](images/gazebo_world.png)
+
 - [ ] Launch
 
 - [ ] Ajoutez `mobile_base.gazebo.xacro` et complétez-le avec :
-    - [ ] Le plugin [gazebo_ros_diff_drive](https://docs.ros.org/en/ros2_packages/rolling/api/gazebo_plugins/generated/classgazebo__plugins_1_1GazeboRosDiffDrive.html) (les balises ROS ne sont pas nécessaires). [Autre exemple](https://github.com/ros-simulation/gazebo_ros_pkgs/wiki/ROS-2-Migration:-Diff-drive)  
+    - [ ] [Le plugin](Help_Gazebo_Plugins)
 
     - Les couleurs et éventuellement, pour les pièces en contact avec le sol, les coefficients de friction (mu1, mu2). Exemple : 
         ```xml
@@ -39,18 +43,21 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 
 
 
+
+
+
+
+### Création du bras
+
+
+- [ ] Créez / Complétez `arm.xacro` avec votre bras et liez-le à `base_link` dans `arm_standalone.xacro`
+
+- [ ] Créez le launchfile `arm_standalone.launch.py` qui puisse charger le model urdf `arm_standalone.xacro` avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
+
 ### Ajout du bras sous Gazebo
 
-
-
-
-
-
-- [ ] Créez / Complétez `arm.xacro` avec votre bras et liez le à `base_link` dans `arm_standalone.xacro` 
-
-
 - [ ] Ajoutez `arm.gazebo.xacro` et complétez-le avec :
-    - [ ] Le plugin []()
+    - [ ] [Le plugin](Help_Gazebo_Plugins)
 
 
 - [ ] ... :heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES 

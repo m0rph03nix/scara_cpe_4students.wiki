@@ -5,7 +5,7 @@
 
 ## Charger un model de robot avec robot_state_publisher
 
-Avec un URDF, il suffit de suivre le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html)... mais si on ajoute du xacro, il faut ouvrir le fichier xacro de la manière suivante :  
+Avec un URDF, il suffit de suivre le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Using-URDF-with-Robot-State-Publisher.html#create-a-launch-file)... mais si on ajoute du xacro, il faut ouvrir le fichier xacro de la manière suivante :  
 
 ```python
 robot_desc = xacro.process_file(xacro_file).toxml()
