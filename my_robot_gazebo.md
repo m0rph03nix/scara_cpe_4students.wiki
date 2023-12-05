@@ -1,7 +1,7 @@
 # Créer mon propre robot (partie 2 - Gazebo)
-~4h
-
-## Intro
+~4h  
+  
+## Intro  
 
 A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 - Le lancer dans gazebo

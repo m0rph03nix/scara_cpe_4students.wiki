@@ -3,7 +3,7 @@
 
 ## Tuto TF (TF2)
 
-- Suivez le [tutoriel officiel des TF](https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Tf2-Main.html#learning-tf2). Uniquement la partie **Learning rtf2** en python.
+- Suivez le [tutoriel officiel des TF](https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Tf2-Main.html#learning-tf2). Uniquement la partie **Learning TF2** en python.
 
 - N'oubliez pas de suivre les instructions données pour les comptes-rendus
 
@@ -12,7 +12,7 @@
 - Suivez le [tutoriel officiel URDF](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/URDF-Main.html). 
 
 
-### :x: Erreurs dans le tuto : 
+### :heavy_exclamation_mark: Erreurs dans le tuto : 
 
 
 #### Fichiers mesh
