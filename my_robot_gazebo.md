@@ -24,7 +24,7 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
  
     ![gazebo](images/gazebo_world.png)
 
-- [ ] Launch
+- [ ] Créez un fichier Launch pour un lancement avec Gazebo. Appelez-le `mobile_base_sim.launch.py`. Pour cela vous pouvez adapter [l'exemple dans la rubrique d'aide](Help_Launch)
 
 - [ ] Ajoutez `mobile_base.gazebo.xacro` et complétez-le avec :
     - [ ] [Le plugin](Help_Gazebo_Plugins)
