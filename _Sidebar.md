@@ -13,9 +13,9 @@ __2.a. [Créer mon propre robot (URDF)](my_robot)__
 
 __2.b. [Créer mon propre robot (Gazebo)](my_robot_gazebo)__
 
-__3. [Usage de Moveit! pour les bras]()__
+__3. [Usage de Moveit! pour les bras](Moveit)__
 
-__4. [Gérer les contrôleurs et les interfaces]()__
+__4. [Gérer les contrôleurs et les interfaces](ros2_control)__
 
 
 
