@@ -25,3 +25,4 @@ __4. [Gérer les contrôleurs et les interfaces]()__
 - [Robot Model](Help_Robot_Model)
 - [Gazebo Plugins](Help_Gazebo_Plugins)
 - [Launch avec Gazebo](Help_Launch)
+- [Installation du robot scara](Help_install_scara)

@@ -10,7 +10,7 @@ sudo docker exec -it moveit2_container /bin/bash
     command: /bin/bash
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
-      - $XAUTHORITY:/root/.Xauthority
+      #- $XAUTHORITY:/root/.Xauthority
     environment:
       QT_X11_NO_MITSHM: 1
       DISPLAY: $DISPLAY

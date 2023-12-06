@@ -7,3 +7,7 @@ Moveit a laissé la place à Moveit2 suite au passage de ROS à ROS2. Moveit exi
 
 Aussi plusieurs éléments de Moveit sont encore instables en "humble". A cet effet, la partie Moveit, qui était précédemment centrale dans ce module, sera mis de côté cette année.
 
+Passez à [la partie suivante](ros2_control)  
+
+
+
