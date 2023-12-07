@@ -61,7 +61,7 @@ A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fi
 
 - [ ] Commencez par relever (inscrire dans README) dans le fichier world les coordonnées (X,Y) de chaque "points" (A,B,C et D)
 
-- [ ] Écrivez le programme `test_ikpy.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de la librairie [ikpy](https://github.com/Phylliade/ikpy)  
+- [ ] Écrivez le programme `test_ikpy.py` qui permet à l'effecteur de se déplacer en boucle entre les coordonnées ci-dessous en cinématique inverse à partir de la librairie [ikpy](https://github.com/Phylliade/ikpy)  
 
     ```mermaid
     flowchart LR
@@ -69,5 +69,6 @@ A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fi
     B --> A
     ```
 
-- [ ] Écrivez le programme `ik_modrob.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de vos équations écrites en modélisation des robots (S8). Attention toutefois, cette équation est valable à partir du premier "joint revolute". Aussi, les repères n'ont pas la même orientation dans "modélisation des robots" et dans le cadre de ce TP.
-    ![Alt text](images/1.4_MGI_%C3%A9quation.png)
+- [ ] Écrivez le programme `ik_modrob.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de vos équations écrites en modélisation des robots (S8). Attention toutefois, cette équation est valable à partir du premier "joint revolute". Aussi, les repères n'ont pas la même orientation dans "modélisation des robots" et dans le cadre de ce TP.  
+
+    ![image équations](images/1.4_MGI_%C3%A9quation.png)
