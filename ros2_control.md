@@ -36,7 +36,7 @@ Commencez par [installer le robot scara](Help_install_scara)
 
 - [ ] Ouvez le fichier `scara_cpe.ros2_control.xacro` et complétez-le à partir :
     - des infos du [repo](https://github.com/m0rph03nix/dynamixel_hardware)
-    - des infos que vous constatez sur le système (nom du device USB, nombre de moteurs, ...)
+    - des infos que vous constatez sur le système (nom du device USB, [IDs moteurs](Help_install_scara.md#description-du-matériel), ...)
 
 - [ ] Copiez le fichier `scara_sim.launch.py` et nommez-le `scara.launch.py`. Modifier le fichier de sorte à :
 
@@ -50,3 +50,24 @@ Commencez par [installer le robot scara](Help_install_scara)
     - [ ] Lancer le noeud `robot_state_publisher` du paquet `robot_state_publisher` en y chargeant le `robot_description`
 
     - [ ] Lancer le noeud `rviz2` du paquet `rviz2` en y chargeant un fichier rviz de config   
+
+
+
+
+
+## Cinématique inverse
+
+A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fichiers seront créés dans le paquet `scara_cpe_examples`.
+
+- [ ] Commencez par relever (inscrire dans README) dans le fichier world les coordonnées (X,Y) de chaque "points" (A,B,C et D)
+
+- [ ] Écrivez le programme `test_ikpy.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de la librairie [ikpy](https://github.com/Phylliade/ikpy)  
+
+    ```mermaid
+    flowchart LR
+    A --> B
+    B --> A
+    ```
+
+- [ ] Écrivez le programme `ik_modrob.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de vos équations écrites en modélisation des robots (S8). Attention toutefois, cette équation est valable à partir du premier "joint revolute". Aussi, les repères n'ont pas la même orientation dans "modélisation des robots" et dans le cadre de ce TP.
+    ![Alt text](images/1.4_MGI_%C3%A9quation.png)

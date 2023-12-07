@@ -1,5 +1,18 @@
 # Installation du robot scara_cpe
 
+## Description du matériel
+
+![scara_cpe](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/img/scara_cpe_photo.jpg)  
+
+
+Le scara_cpe est un bras robotisé qui est une version simplifiée d'un robot industriel SCARA. Le robot est composé de :
+
+2 moteurs dynamixel AX-12A (ID : 1 et 2)
+4 pièces imprimées en PLA
+1 équerre en acier (pour maintenir le robot avec un boîtier d'ordinateur ou un support d'écran)
+1 électroaimant, pour détecter et saisir des pièces de monnaie (testé avec des pièces de 1, 2 et 5 centimes)
+1 carte électronique pour piloter un électroaimant en tant qu'actionneur et en tant que capteur inductif.
+
 ## Branchement moteurs
 
 Branchez le dongle USB en passant par la [carte hub d'alimentation](https://www.generationrobots.com/fr/400867-smps2dynamixel.html). Reliez ensuite ce dernier aux moteurs et à l'alimentation 12V.  
