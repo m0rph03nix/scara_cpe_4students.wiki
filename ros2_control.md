@@ -71,4 +71,4 @@ A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fi
 
 - [ ] Écrivez le programme `ik_modrob.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de vos équations écrites en modélisation des robots (S8). Attention toutefois, cette équation est valable à partir du premier "joint revolute". Aussi, les repères n'ont pas la même orientation dans "modélisation des robots" et dans le cadre de ce TP.  
 
-    ![image équations](images/1.4_MGI_%C3%A9quation.png)
+    ![image équations](images/1.4_MGI_équation.png)
