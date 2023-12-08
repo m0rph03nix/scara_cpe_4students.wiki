@@ -40,6 +40,8 @@ Commencez par [installer le robot scara](Help_install_scara)
 
 - [ ] Copiez le fichier `scara_sim.launch.py` et nommez-le `scara.launch.py`. Modifier le fichier de sorte à :
 
+    - [ ] Supprimer ce qui est relatif à gazebo 
+
     - [ ] Lancer le noeud `ros2_control_node` du paquet `controller_manager` en y chargeant le `robot_description` ainsi que la config des controlleurs que vous trouverez dans `config/scara_controller.yaml` (cf internet)
 
     - [ ] Lancer le noeud `spawner` du paquet `controller_manager` en y chargeant le controlleur `joint_state_broadcaster` (cf internet).  
@@ -52,12 +54,15 @@ Commencez par [installer le robot scara](Help_install_scara)
     - [ ] Lancer le noeud `rviz2` du paquet `rviz2` en y chargeant un fichier rviz de config   
 
 
+- [ ] Une config moveit se trouve dans `scara_cpe_moveit2`. Lancez `move_group.launch.py` déjà présent dans ce paquet. Lancez dans un autre terminal `scara.launch.py`.
 
+
+- [ ] Dans Rviz et son plugin Moveit, allez dans le menu déroulant "Goal state", mettez "Left" ou "Right" et cliquez sur "Plan & Execute".
 
 
 ## Cinématique inverse
 
-A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fichiers seront créés dans le paquet `scara_cpe_examples`.
+A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fichiers seront créés dans le paquet `scara_cpe_examples`. Vos programmes pourront être testé à minima sur Gazebo et idéalement sur le robot Réel.
 
 - [ ] Commencez par relever (inscrire dans README) dans le fichier world les coordonnées (X,Y) de chaque "points" (A,B,C et D)
 
@@ -72,3 +77,17 @@ A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fi
 - [ ] Écrivez le programme `ik_modrob.py` qui permet à l'effecteur de se déplacer aux coordonnées ci-dessous en cinématique inverse à partir de vos équations écrites en modélisation des robots (S8). Attention toutefois, cette équation est valable à partir du premier "joint revolute". Aussi, les repères n'ont pas la même orientation dans "modélisation des robots" et dans le cadre de ce TP.  
 
     ![image équations](https://raw.githubusercontent.com/wiki/m0rph03nix/scara_cpe_4students/images/1.4_MGI_%C3%A9quation.png)
+
+
+
+## Écriture du plugin ros2_control pour la carte électro-aimant
+
+- [ ] Expliquez le fonctionnement de l'électro-aimant à partir du [code suivant](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/scara_cpe_robot/src/emagnet_student.cpp) (C++ ROS1)
+
+
+Questions bonus :
+
+- [ ] Écrivez un plugin matériel pour cette carte à partir de [cette vidéo](https://www.youtube.com/watch?v=be-5DPuDtO8)
+
+
+- [ ] Attrapez des pièces de monnaies :)
