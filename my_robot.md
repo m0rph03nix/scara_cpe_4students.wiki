@@ -69,7 +69,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
 - [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
 
-- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant). Passer à xacro nécessite aussi de [modifier votre launchfile](Help_Robot_Model) (sauf si déjà fait initialement en xacro bien-sûr).
+- [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant). Passer à xacro nécessite aussi de [modifier votre launchfile](Help_Robot_Model) (sauf si déjà fait initialement en xacro bien-sûr). Vous trouverez [ici](Help_Robot_Model#inclure-des-fichiers-xacro) un exemple pour votre fichier xacro principal.  
 
 - [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
     - [ ] `<collision>`. Then display the collision in rviz 
