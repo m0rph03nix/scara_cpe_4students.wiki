@@ -51,10 +51,21 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 - [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch 
 urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
-- [ ] Créez le launchfile `mobile_base.launch.py` qui puisse charger le model urdf avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
-    :warning: Veillez à renseigner votre paquet de ces nouveaux fichier (cf [Contenus des paquets ROS](Help_Packages))
+- [ ] Créez le launchfile `mobile_base.launch.py` qui puisse charger le model urdf avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ). Lancez-le launch file et Rviz séparément. Cherchez manuellement comme afficher "Robot Model". Vous constaterez que les joints non "fixed" ont un problème, car aucune valeure de la position courante des joints n'est publiée. Temporairement vous pouvez ajouter ce noeud au LaunchFile pour donner des valeurs de joints avec des sliders :  
+    ```python
+        # Node for joint_state_publisher_gui to control joints with sliders
+        Node(
+            package='joint_state_publisher_gui',
+            executable='joint_state_publisher_gui',
+            name='joint_state_publisher_gui',
+            output='screen',
+            parameters=[{'use_sim_time': use_sim_time}],
+        ),
+    ```
+    :warning: Veillez à renseigner les nouveaux dossiers (ou fichiers) dans votre paquet (cf [Contenus des paquets ROS](Help_Packages))
 
 - [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`) au fichier launch
+    :warning: Veillez à renseigner les nouveaux dossiers (ou fichiers) dans votre paquet (cf [Contenus des paquets ROS](Help_Packages))
 
 - [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
 
