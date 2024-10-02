@@ -8,7 +8,7 @@
 Avec un URDF, il suffit de suivre le [tuto](https://docs.ros.org/en/foxy/Tutorials/Intermediate/URDF/Using-URDF-with-Robot-State-Publisher.html#create-a-launch-file)... mais si on ajoute du xacro, il faut ouvrir le fichier xacro de la manière suivante :  
 
 ```python
-robot_desc = xacro.process_file(xacro_file).toxml()
+robot_desc = xacro.process_file(xacro_file).toxml() # il faut du coup aussi import xacro
 ```
 
 en lieu et place de :
@@ -46,8 +46,7 @@ Exemple dans son contexte :
             executable='robot_state_publisher',
             name='robot_state_publisher',
             output='screen',
-            parameters=[{'use_sim_time': use_sim_time, 'robot_description': robot_desc}],
-            arguments=[urdf]),
+            parameters=[{'use_sim_time': use_sim_time, 'robot_description': robot_desc}])
 
     ])    
 ```
