@@ -72,8 +72,8 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 - [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant). Passer à xacro nécessite aussi de [modifier votre launchfile](Help_Robot_Model) (sauf si déjà fait initialement en xacro bien-sûr). Vous trouverez [ici](Help_Robot_Model#inclure-des-fichiers-xacro) un exemple pour votre fichier xacro principal.  
 
 - [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
-    - [ ] `<collision>`. Then display the collision in rviz 
-    - [ ] `<inertial>`. You can write macros (in `common.xacro`) for the common shapes you use. Check [here](https://en.wikipedia.org/wiki/List_of_moments_of_inertia#List_of_3D_inertia_tensors) the `<inertia>` sub tag.
+    - [ ] `<collision>`. Puis trouvez sous Rviz comment afficher la zone de collision
+    - [ ] `<inertial>`. Vous pouvez écrire des macros (dans `common.xacro`) pour les formes géométriques que vous utlisez. Pour mieux comprendre l'attribut `<inertia>` dans `<inertial>`, cliquez [ici](https://en.wikipedia.org/wiki/List_of_moments_of_inertia#List_of_3D_inertia_tensors).  
 
 - [ ] Ajoutez à `mobile_base.xacro` un link `base_footprint` qui soit la projection au sol de `base_link`. Exemple [ici](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/)
 
