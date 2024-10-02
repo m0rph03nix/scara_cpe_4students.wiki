@@ -44,18 +44,17 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 ```
 
 ## Tâches :pencil2:
-- [ ] Trouver un nom à ton robot :blush:
+- [ ] Trouvez un nom à votre robot :blush:
 
-- [ ] Créer le paquet
+- [ ] Créez le paquet
 
 - [ ] Créez __UN__ fichier urdf très minimaliste (exemple tuto?) et testez le avec `ros2 launch 
 urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
 - [ ] Créez le launchfile `mobile_base.launch.py` qui puisse charger le model urdf avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
+    :warning: Veillez à renseigner votre paquet de ces nouveaux fichier (cf [Contenus des paquets ROS](Help_Packages))
 
 - [ ] Ajoutez le lancement de rviz et sa configuration (`config/<nom du robot>.rviz`) au fichier launch
-
-- [ ] Veillez à renseigner votre paquet de ces nouveaux fichier (cf [Contenus des paquets ROS](Help_Packages))
 
 - [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
 
