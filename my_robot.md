@@ -64,7 +64,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
     ```
     :warning: Veillez à renseigner les nouveaux dossiers (ou fichiers) dans votre paquet (cf [Contenus des paquets ROS](Help_Packages))
 
-- [ ] Enregistrez la configuration de Rviz dans `config/<nom du robot>.rviz`. Dans le fichier launch, ajoutez maintenant aussi le lancement de  Rviz avec en paramètre ce fichier de config.   
+- [ ] Enregistrez la configuration de Rviz dans `config/<nom du robot>.rviz`. Dans le fichier launch, ajoutez maintenant aussi le lancement de  Rviz avec en argument le chargement de ce fichier de config.   
     :warning: Veillez à renseigner les nouveaux dossiers (ou fichiers) dans votre paquet (cf [Contenus des paquets ROS](Help_Packages))
 
 - [ ] Dans votre unique fichier URDF, définissez visuellement votre base mobile (hors bras) et testez
