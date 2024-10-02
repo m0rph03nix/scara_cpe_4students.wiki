@@ -75,7 +75,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
     - [ ] `<collision>`. Mettez par défaut la même chose qu'en `<visual>`. Puis trouvez sous Rviz comment afficher la zone de collision.  
     - [ ] `<inertial>`. Vous pouvez écrire des macros (dans `common.xacro`) pour les formes géométriques que vous utlisez. Pour mieux comprendre l'attribut `<inertia>` dans `<inertial>`, cliquez [ici](https://en.wikipedia.org/wiki/List_of_moments_of_inertia#List_of_3D_inertia_tensors).  
 
-- [ ] Ajoutez à `mobile_base.xacro` un link `base_footprint` qui soit la projection au sol de `base_link`. Exemple [ici](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/)
+- [ ] Ajoutez à `mobile_base.xacro` un link `base_footprint` (parent "vide") qui soit la projection au sol de `base_link` (fils). Exemple [ici](https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/). 
 
 Avant de passer à la [suite](my_robot_gazebo), n'oubliez pas de mettre des vues de votre robot (visual, collision, ...) dans votre compte-rendu.
 
