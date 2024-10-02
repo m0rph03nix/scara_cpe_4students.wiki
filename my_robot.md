@@ -35,7 +35,7 @@ Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot 
 ├── urdf
 │   ├── arm.gazebo.xacro            # Contient les 'couleurs' et 'plugins' du bras pour Gazebo
 │   ├── arm.xacro                   # Contient le bras seul (sans link nommé `base_link`)
-│   ├── arm_standalone.xacro        # Appelle arm.xacro en le liant à `base_link`communes 
+│   ├── arm_standalone.xacro        # Appelle arm.xacro en le liant à `base_link` par un joint "fixed" 
 │   ├── common.xacro                # Contient la définition des couleurs et macros  
 │   ├── mobile_base.gazebo.xacro    # Contient les 'couleurs' et 'plugins' de la base pour Gazebo
 │   ├── mobile_base.xacro           # Contient la base mobile seule
