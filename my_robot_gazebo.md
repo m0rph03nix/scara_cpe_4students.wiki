@@ -52,7 +52,8 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 ### Création du bras
 
 
-- [ ] Créez / Complétez `arm.xacro` avec votre bras et liez-le à `base_link` dans `arm_standalone.xacro`
+- [ ] Créez / Complétez `arm.xacro` avec la description urdf du bras que vous soulez réaliser. Liez-le à `base_link` dans un autre fichier nommé `arm_standalone.xacro`.  
+
     :bulb: Il doit y avoir un et un seul `base_link` par robot. Si on veut utiliser le bras seul ou sur une base mobile, une des possibilités (celle proposée dans cette tâche), est de définir le `base_link` en-dehors du fichier xacro définissant le bras, afin de le "fixer" où on veut : Seul (standalone), ou sur la base mobile qui a déjà un `base_link`.  
 
 - [ ] Créez le launchfile `arm_standalone.launch.py` qui puisse charger le model urdf `arm_standalone.xacro` avec `robot_state_publisher` (cf [aide](Help_Robot_Model) ) (Rviz lancé séparément )  
