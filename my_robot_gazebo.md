@@ -30,9 +30,7 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
  
     ![gazebo](images/gazebo_world.png)
 
-- [ ] Créez un fichier Launch pour un lancement avec Gazebo. Appelez-le `mobile_base_sim.launch.py`. Pour cela vous pouvez adapter [l'exemple dans la rubrique d'aide](Help_Launch)
-
-- [ ] Ajoutez `mobile_base.gazebo.xacro` et complétez-le avec :
+- [ ] Créez `mobile_base.gazebo.xacro` (à 'include' dans votre xacro principal) et complétez-le avec :
     - [ ] [Le plugin](Help_Gazebo_Plugins)
 
     - Les couleurs et éventuellement, pour les pièces en contact avec le sol, les coefficients de friction (mu1, mu2). Exemple : 
@@ -42,10 +40,12 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
             <mu1 value="0.01" />
             <mu2 value="0.01" />
         </gazebo>
-        ```
+        ```  
+
+- [ ] Créez un fichier Launch pour un lancement avec Gazebo de votre robot dans le monde créé précédement. Appelez ce launcher `mobile_base_sim.launch.py`. Pour cela vous pouvez adapter [l'exemple dans la rubrique d'aide](Help_Launch). 
 
 
-- [ ] ... :heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES 
+<!-- - [ ] ... :heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES -->
 
 
 
