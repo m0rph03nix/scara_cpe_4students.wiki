@@ -20,7 +20,13 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 
 ### Lancement de la base sous Gazebo
 
-- [ ] Créez un "monde" sous Gazebo. Amusez-vous mais ne chargez pas trop. Ne mettez rien au centre pour pouvoir accueillir le robot. Tapez `gazebo` dans votre terminal, puis laissez-vous inspirer par l'image ci-dessous avant d'enregistrer votre config dans un fichier `world` à mettre dans votre paquet :  
+- [ ] Si `~./gazebo/models` n'existe pas, tapez les commandes suivantes : 
+    ```bash
+        cd ~./gazebo  
+        git clone git@github.com:osrf/gazebo_models.git models  
+    ```
+
+- [ ] Tapez `gazebo` dans votre terminal. Créez un "monde" sous Gazebo (l'image ci-dessous n'est qu'un exemple qui peut vous inspirer). Amusez-vous mais ne chargez pas trop. Ne mettez rien au centre pour pouvoir accueillir le robot. Enregistrez votre config dans un fichier `world` à mettre dans votre paquet :  
  
     ![gazebo](images/gazebo_world.png)
 
