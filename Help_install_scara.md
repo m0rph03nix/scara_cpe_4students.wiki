@@ -21,7 +21,7 @@ Branchez le dongle USB en passant par la [carte hub d'alimentation](https://www.
 
 ## Logiciels moteurs
 
-Clonez les 3 pacquets ci-dessous comme il suit :  
+Clonez les 3 paquets ci-dessous comme il suit :  
 
 ```yaml
 ├── src
@@ -40,13 +40,12 @@ Clonez les 3 pacquets ci-dessous comme il suit :
 ```
 
 ```bash
-
+# dans src
 git clone git@github.com:ROBOTIS-GIT/dynamixel-workbench.git -b humble-devel
-
+# dans src
 git clone git@github.com:m0rph03nix/dynamixel_hardware.git -b humble
-
+# AU même niveau que 'my_robot'
 git clone https://github.com/m0rph03nix/scara_cpe_4students.git -b ros2-template
-
 
 ```
 
