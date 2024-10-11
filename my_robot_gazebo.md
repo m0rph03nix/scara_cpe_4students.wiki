@@ -61,8 +61,11 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 ### Ajout du bras sous Gazebo
 
 - [ ] Ajoutez `arm.gazebo.xacro` et complétez-le avec :
-    - [ ] [Le plugin](Help_Gazebo_Plugins)
+    - [ ] Les couleurs (material)
+    - [ ] [Les plugins](Help_Gazebo_Plugins) permettant de voir l'état du bras ainsi et de le piloter.
 
+- [ ] Créez le launchfile `arm_standalone_sim.launch.py` qui permet de charger le bras sous gazebo
 
-- [ ] ... :heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES 
+- [ ] Créez le launchfile `<nom_de_votre_robot>_sim.launch.py` qui permet de charger le model complet du robot sous gazebo
+
 
