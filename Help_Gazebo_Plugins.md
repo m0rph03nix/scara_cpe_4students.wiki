@@ -7,7 +7,11 @@
 - [Excellente explication](https://articulatedrobotics.xyz/tutorials/ready-for-ros/gazebo/) (partie texte) et bons exemples d'implémentation d'une simulation sous gazebo.  
 
 
-## Plugins (sans ros_control) utiles au projet  
+## Plugins Gazebo
+
+Le plugin gazebo_ros2_control permets d'interfacer tous les capteurs / actionneurs / systèmes d'un robot simulé sous gazebo. Il a l'avantage de pouvoir être interfacé de la même manière qu'un hardware réel avec ros2_control. Il a en revanche l'inconvénient d'être plus difficile à appréhender car il necessite de maitriser le framework ros2_control qui sera vu dans un second temps.  
+
+Les multiples plugins ci-dessous sont **indépendant** de ros2_control. Ce sont des interfaces spécifiques à gazebo, beaucoup plus simple à implémenter et interfacer:  
   
 ### Plugin d’entraînement différentiel (Base mobile) 
 
@@ -85,7 +89,7 @@
     ros2 topic echo /joint_states
     ```    
 
-### Plugin de souscription pilotage d'une trajectoire de bras  
+### Plugin pilotage d'une trajectoire de bras  
 
 - [Doc ROS2 d’adaptation du plugin](https://docs.ros.org/en/ros2_packages/rolling/api/gazebo_plugins/generated/classgazebo__plugins_1_1GazeboRosJointPoseTrajectory.html)   
 
