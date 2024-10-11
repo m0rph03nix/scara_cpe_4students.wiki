@@ -4,7 +4,7 @@
 ## Doc Gazebo
 - [Doc officielle de Gazebo](https://classic.gazebosim.org/tutorials?tut=ros_gzplugins) :warning: Attention, certains noms de balises ne sont pas à jour (naming ROS1). Voir ci-dessous pour plus de détails.  
 
-- [Excellente explication](https://articulatedrobotics.xyz/tutorials/ready-for-ros/gazebo/) (partie texte) et bons exemples d'implémentation d'une simulation sous gazebo.  
+- [Bon article](https://articulatedrobotics.xyz/tutorials/ready-for-ros/gazebo/) (partie texte) avec exemples d'interfaçage d'une simulation sous gazebo avec ROS2.  
 
 
 ## Plugins Gazebo
