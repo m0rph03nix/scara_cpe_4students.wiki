@@ -1,4 +1,6 @@
-# contrôleurs et interfaces
+# Contrôleurs et interfaces  
+
+Cette partie est **indépendante** des parties précédentes afin d'éviter de trainer de potentiels problèmes et surtout afin d'avoir un robot réel avec son jumeau numérique.
 
 Commencez par [installer le robot scara](Help_install_scara)
 
