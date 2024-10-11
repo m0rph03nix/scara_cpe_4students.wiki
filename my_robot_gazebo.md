@@ -45,8 +45,6 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 - [ ] Créez un fichier Launch pour un lancement avec Gazebo de votre robot dans le monde créé précédement. Appelez ce launcher `mobile_base_sim.launch.py`. Pour cela vous pouvez adapter [l'exemple dans la rubrique d'aide](Help_Launch). 
 
 
-<!-- - [ ] ... :heavy_exclamation_mark: LES TÂCHES NE SONT PAS ENCORE TOUTES LISTÉES -->
-
 
 
 ### Création du bras
@@ -66,6 +64,6 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 
 - [ ] Créez le launchfile `arm_standalone_sim.launch.py` qui permet de charger le bras sous gazebo
 
-- [ ] Créez le launchfile `<nom_de_votre_robot>_sim.launch.py` qui permet de charger le model complet du robot sous gazebo
+- [ ] Créez le launchfile `<nom_de_votre_robot>_sim.launch.py` qui permet de charger le model complet du robot sous gazebo. Pour cela, vous ajouterez les xacro associés au bras à votre xacro principal.
 
 
