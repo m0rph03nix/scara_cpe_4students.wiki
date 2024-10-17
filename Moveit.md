@@ -105,6 +105,13 @@ Dans cette partie nous allons :
 
 - Si votre bras (orange, qui correspond à la consigne) s'est bien déplacé, cliquez sur `Plan & Execute`. Vous devriez voir votre bras se déplacer vers son homologue orange représentant la consigne
 
+- Dans les "Displays" de Rviz, désactivez/activez/analysez :memo: les attributs suivants de `MotionPlanning` :  
+  - `Scene Robot` -> `Show Robot Visual` 
+  - `Planning Request` -> `Query Goal State`
+  - `Planned Path` -> `Show Robot Visual`
+
+
+![](images/SetupAssist2/16.png)
 
 
 
@@ -129,7 +136,7 @@ Dans cette partie nous allons :
 
 
 
-Passez à [la partie suivante](ros2_control)  
+
 
 
 
