@@ -51,8 +51,59 @@ Dans cette partie nous allons :
 
 ![](images/SetupAssist2/4.png)
 
-- 
+- Dans l'onglet `Robot Poses` mettez au moins les 2 poses suivantes :
+    - `home` avec les valeurs par défaut
+    - `bend` avec toutes les valurs différentes des valeurs apr défaut
 
+![](images/SetupAssist2/6.png)
+
+- Dans l'onglet `End Effectors`, mettez un nom d'effecteur. Il est recommandé de mettre le même nom que le dernier link de la chine cinématique du bras. Dernier link que vous renseignerez également dans le champs `Parent Link usually part of the arm`
+
+![](images/SetupAssist2/7.png)
+
+- Dans l'onglet `Passive Joints`, basculez les articulations qui ne concernent pas le bras dans la catégorie `Passive joints` :  
+
+![](images/SetupAssist2/8.png)
+
+- Dans l'onglet `ROS 2 Controllers`, cliquez juste sur le bouton `Auto ...`
+
+![](images/SetupAssist2/9.png)
+
+- Dans l'onglet `MoveIt Controllers`, cliquez juste sur le bouton `Auto ...`
+
+![](images/SetupAssist2/10.png)
+
+- Dans l'onglet `Perception`, on pourrait définir une camera 3D par exemple, mais pour le TP nous laisserons `None` 
+
+![](images/SetupAssist2/11.png)
+
+- Dans l'onglet `Author Information`, il est obligatoire de laisser ses coordonnées, sinon on ne peut pas générer le paquet. De plus j'impose pour le rendu qu'il y ait le nom prénom et mail CPE de la personne qui a créé le paquet.
+
+![](images/SetupAssist2/12.png)
+
+- Dans l'onglet `Configuration Files`, cliquez sur `Browse` pour selectionnez le dossier qui sera votre nouveau paquet ROS. **A côté** de votre dossier `<nom_de_votre_robot>_description`, créez un dossier `<nom_de_votre_robot>_moveit_config` et selectionnez le :  
+
+![](images/SetupAssist2/13.png)
+
+- Pour finir, cliquez sur `Generate Package` puis `Exit Setup Assistant` :  
+
+![](images/SetupAssist2/14.png)
+
+- :warning: Bug fix ROS2 humble. Dans le fichier `joint_limits.yaml` présent dans le dossier `config` de ce nouveau paquet, changez les nombre entiers en décimaux (e.g. `0` -> `0.0` )
+
+![](images/SetupAssist2/14b.png)
+
+- Compilez et sourcez votre workspace
+
+- Lancez le fichier demo.launch.py qui se trouve dans le nouveau paquet :  
+
+- Rviz se lance avec votre robot et une "sphere" bleu cyan à extremité du bras (à l'emplacement du dernier link de la chaine cinématique)
+
+- Essayer de déplacer la sphere en maintenant le click sur elle et en déplaçant la souris... cela ne fonctionne probablement pas, car vous demandez une pose (position + orientation) que votre bras ne peut probablement pas atteindre avec son nombre de degrés de libertés. Cliquez maintenant sur la checkbox `Approx IK Solutions`, puis réessayez.
+
+![](images/SetupAssist2/15.png)
+
+- Si votre bras (orange, qui correspond à la consigne) s'est bien déplacé, cliquez sur `Plan & Execute`. Vous devriez voir votre bras se déplacer vers son homologue orange représentant la consigne
 
 
 
