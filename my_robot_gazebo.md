@@ -22,7 +22,7 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 
 - [ ] Si `~./gazebo/models` n'existe pas, tapez les commandes suivantes pour avoir une liste d'objets à disposition dans Gazebo (onglet 'Insert') : 
     ```bash
-        cd ~./gazebo  
+        cd ~/.gazebo  
         git clone git@github.com:osrf/gazebo_models.git models  
     ```
 
