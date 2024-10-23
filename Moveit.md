@@ -117,7 +117,7 @@ Dans cette partie nous allons :
 
 
 
-## 3. Réaliser un code simple de déplacement du bras 
+## 3. Réaliser un code simple de déplacement du bras 
 
 Ceci est optionnel pour cette année. Faites dabord la [section suivant]().  
 
