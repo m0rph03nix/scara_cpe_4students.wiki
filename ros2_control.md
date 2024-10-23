@@ -64,7 +64,7 @@ Commencez par [installer le robot scara](Help_install_scara)
 - [ ] Dans Rviz et son plugin Moveit, allez dans le menu déroulant "Goal state", mettez "Left" ou "Right" et cliquez sur "Plan & Execute".
 
 
-## Cinématique inverse
+## Cinématique inverse (optionnel)
 
 A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fichiers seront créés dans le paquet `scara_cpe_examples`. Vos programmes pourront être testé à minima sur Gazebo et idéalement sur le robot Réel.
 
@@ -84,7 +84,7 @@ A défaut d'utiliser Moveit, on va implémenter une cinématique inverse. Vos fi
 
 
 
-## Écriture du plugin ros2_control pour la carte électro-aimant
+## Écriture du plugin ros2_control pour la carte électro-aimant (optionnel)
 
 - [ ] Expliquez le fonctionnement de l'électro-aimant à partir du [code suivant](https://github.com/m0rph03nix/scara_cpe_4students/blob/master/scara_cpe_robot/src/emagnet_student.cpp) (C++ ROS1)
 
