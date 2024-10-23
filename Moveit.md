@@ -119,7 +119,7 @@ Dans cette partie nous allons :
 
 ## 3. Réaliser un code simple de déplacement du bras 
 
-Ceci est optionnel pour cette année. Faites dabord la [section suivant]().  
+Ceci est optionnel pour cette année. Faites dabord la [section suivante](https://github.com/m0rph03nix/scara_cpe_4students/wiki/ros2_control).  
 
 Sinon utilisez [cette API](https://github.com/m0rph03nix/pymoveit2) (branche tp, projet "forké") et déplacez le robot en utilisant `ex_joint_goal.py`. Au préalable, dans le dossier `pymoveit2/robots` créez un fichier pour votre propre robot, à partir du mien, `aloha_bot.py`.  
 
