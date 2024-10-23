@@ -93,6 +93,8 @@ Dans cette partie nous allons :
 
 ![](images/SetupAssist2/14b.png)
 
+## 2. Déplacer le bras au travers du plugin moveit de Rviz
+
 - Compilez et sourcez votre workspace
 
 - Lancez le fichier demo.launch.py qui se trouve dans le nouveau paquet :  
@@ -115,9 +117,13 @@ Dans cette partie nous allons :
 
 
 
+## 3. Réaliser un code simple de déplacement du bras 
 
+Ceci est optionnel pour cette année. Faites dabord la [section suivant]().  
 
+Sinon utilisez [cette API](https://github.com/m0rph03nix/pymoveit2) (branche tp, projet "forké") et déplacez le robot en utilisant `ex_joint_goal.py`. Au préalable, dans le dossier `pymoveit2/robots` créez un fichier pour votre propre robot, à partir du mien, `aloha_bot.py`.  
 
+Tentez de faire un mouvement en cinématique inverse.
 
 
 
