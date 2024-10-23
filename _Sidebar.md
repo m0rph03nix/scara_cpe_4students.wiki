@@ -20,7 +20,7 @@ __4. [Gérer les contrôleurs et les interfaces](ros2_control)__
 
 
 # Aide
-- [Installer son ordi](Help_Laptop_install.md)
+- [Installer son ordi](Help_Laptop_install)
 - [Markdown](Markdown)  
 - [Contenus des paquets ROS](Help_Packages)
 - [Robot Model](Help_Robot_Model)
