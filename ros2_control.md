@@ -40,7 +40,7 @@ Commencez par [installer le robot scara](Help_install_scara)
 
 - [ ] Ouvez le fichier `scara_cpe.ros2_control.xacro` et complétez-le à partir :
     - des infos du [repo](https://github.com/m0rph03nix/dynamixel_hardware) de dynamixel_hardware
-    - des infos que vous constatez sur le système (nom du device USB, [IDs moteurs](Help_install_scara.md#description-du-matériel), ...)
+    - des infos que vous constatez sur le système (nom du device USB, [IDs moteurs](Help_install_scara#description-du-matériel), ...)
 
 - [ ] Copiez le fichier `scara_sim.launch.py` et nommez-le `scara.launch.py`. Modifier le fichier de sorte à :
 
