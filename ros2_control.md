@@ -6,7 +6,7 @@ Commencez par [installer le robot scara](Help_install_scara)
 
 ## Intro
 
-- [ ] Renseignez-vous sur [ros2_control](https://control.ros.org/master/doc/getting_started/getting_started.html) et écrivez avec vos propres mots, en français, à quoi ça sert ! Vous pouvez reprendre dans votre README des shémas de la docs.
+- [ ] Renseignez-vous sur [ros2_control](https://control.ros.org/master/doc/getting_started/getting_started.html) (déjà installé) et écrivez avec vos propres mots, en français, à quoi ça sert ! Vous pouvez reprendre dans votre README des shémas de la docs.
 
 ## Gazebo
 
@@ -32,6 +32,8 @@ Commencez par [installer le robot scara](Help_install_scara)
 
 
 - [ ] Ecrivez un code python permettant de faire la même chose que la commande ci-dessus. Pour cela créez un paquet à côté de `scara_cpe_description` appelé `scara_cpe_examples`, et placez-y votre code. Ce dernier devra en boucle alterner d'une position à une autre, avec un mouvement d'une durée de 3 secondes.  
+
+:bulb: Si ce n'est pas encore fait, je vous suggère vivement d'installer le plugin VSCode `ROS` (Microsoft). Il vous permettra d'avoir l'auto-complétion lorsque vous codez (pour vérifier que ça fonctionne, vos imports python doivent avoir une couleure bleue).  
 
 
 ## Robot réel
