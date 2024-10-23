@@ -1,6 +1,10 @@
 
 # Instructions pour les TPs
 
+## Environnement de travail
+
+Les PCs de l'école permettent le bon fonctionnement du TP sous Linux. Si vous avez votre propre ordinateur, préparez [l'environnement suivant](Help_Laptop_install)
+
 ## Organisation des groupes de travail :two_men_holding_hands:
 - 1 ou 2 personnes max par groupe
 - groupes renseignés au prof au début de la première séance (les groupes restent les mêmes pour toute la durée du module)
