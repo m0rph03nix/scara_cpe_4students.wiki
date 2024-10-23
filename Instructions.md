@@ -3,7 +3,7 @@
 
 ## Environnement de travail
 
-Les PCs de l'école permettent le bon fonctionnement du TP sous Linux. Si vous avez votre propre ordinateur, préparez [l'environnement suivant](Help_Laptop_install) que vous retrouverez dans l'aide (menu à droite).
+Les PCs de l'école permettent le bon fonctionnement du TP sous Linux. Si vous avez votre propre ordinateur, préparez l'environnement de travail en cliquant sur [Installer son ordi](Help_Laptop_install) que vous retrouverez dans l'aide (menu à droite).
 
 ## Organisation des groupes de travail :two_men_holding_hands:
 - 1 ou 2 personnes max par groupe
