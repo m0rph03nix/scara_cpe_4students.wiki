@@ -2,7 +2,7 @@
 ~4h
 
 
-Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot doit être simple et réalisable... alors ne vous emballez pas trop ! Aussi, il faut lire tout ce qui suis avant de commencer.
+Imaginez un robot constitué d'une base mobile et d'un bras articulé. Ce robot doit être simple et réalisable... alors ne vous emballez pas trop ! Aussi, il faut lire tout ce qui suit avant de commencer.
 
 ## Voici quelques exigences :
 
@@ -71,7 +71,7 @@ urdf_tutorial display.launch.py model:=/path/to/file.urdf`
 
 - [ ] Commencez à scinder votre URDF en plusieurs fichier `xacro` tel que [défini ici](#détails-des-fichiers-urdf) (sans gazebo pour l'instant). Passer à xacro nécessite aussi de [modifier votre launchfile](Help_Robot_Model) (sauf si déjà fait initialement en xacro bien-sûr). Vous trouverez [ici](Help_Robot_Model#inclure-des-fichiers-xacro) un exemple pour votre fichier xacro principal.  
 
-- [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/humble/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
+- [ ] Complétez les balises nécessaires à Gazebo dans les fichiers déjà en place (ne pas créer les fichiers avec extension gazebo) tel que vous l'avez vu dans le [tuto](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html) : 
     - [ ] `<collision>`. Mettez par défaut la même chose qu'en `<visual>`. Puis trouvez sous Rviz comment afficher la zone de collision.  
     - [ ] `<inertial>`. Vous pouvez écrire des macros (dans `common.xacro`) pour les formes géométriques que vous utlisez. Pour mieux comprendre l'attribut `<inertia>` dans `<inertial>`, cliquez [ici](https://en.wikipedia.org/wiki/List_of_moments_of_inertia#List_of_3D_inertia_tensors).  
 
