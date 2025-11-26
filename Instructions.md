@@ -17,7 +17,7 @@ Les PCs de l'école permettent le bon fonctionnement du TP sous Linux. Si vous a
 
 ### Comptes-rendus :memo:
 
-Chaque TP doit reprendre le fichier markdown(*.md) du sujet pour en faire un compte-rendu avec :
+Chaque TP doit reprendre le fichier markdown (*.md) du sujet pour en faire un compte-rendu avec :
 - extraits de code pertinents et les lignes de commande associées
 - impressions d'écran pertinentes
 - et surtout conclusions pertinentes (en français) sur la base du code des impressions d'écran
