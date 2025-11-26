@@ -5,9 +5,8 @@
 ### Choix technologiques concernant MoveIt! dans ce module
 MoveIt est un logiciel open-source largement utilisé dans la robotique pour la planification de mouvements. Il fait partie de l'écosystème de ROS.  
 
-Moveit a laissé la place à Moveit2 suite au passage de ROS à ROS2. Moveit existe avec une API python (en plus de l'API par défaut en C++) nommée moveit_commander. L'API python pour MoveIt2 s'appelle `moveit_py` et son développement a démarré après ROS humble. On retrouve `moveit_py` dans la version `rolling` de ROS2, c'est à dire la version en cour de développement. 
+Moveit a laissé la place à Moveit2 suite au passage de ROS à ROS2. Moveit existe avec une API python (en plus de l'API par défaut en C++) nommée moveit_commander. L'API python pour MoveIt2 s'appelle `moveit_py` et son développement a démarré après ROS humble. On retrouve `moveit_py` dans la version à partir de la version `jazzy`, ou en `rolling`, c'est à dire la version en cour de développement. 
 
-Nous utiliserons donc dans ce module une API non officielle de moveit2 en python, afin de ne pas alourdir ce module avec du C++.
 
 ### Etapes avec MoveIt! dans ce module
 
@@ -89,7 +88,7 @@ Dans cette partie nous allons :
 
 ![](images/SetupAssist2/14.png)
 
-- :warning: Bug fix ROS2 humble. Dans le fichier `joint_limits.yaml` présent dans le dossier `config` de ce nouveau paquet, changez les nombre entiers en décimaux (e.g. `0` -> `0.0` )
+- :warning: Bug fix ROS2 humble (corrigé en Jazzy). Dans le fichier `joint_limits.yaml` présent dans le dossier `config` de ce nouveau paquet, changez les nombre entiers en décimaux (e.g. `0` -> `0.0` )
 
 ![](images/SetupAssist2/14b.png)
 
@@ -121,7 +120,37 @@ Dans cette partie nous allons :
 
 Ceci est optionnel pour cette année. Faites dabord la [section suivante](https://github.com/m0rph03nix/scara_cpe_4students/wiki/ros2_control).  
 
-Sinon utilisez [cette API](https://github.com/m0rph03nix/pymoveit2) (branche tp, projet "forké") et déplacez le robot en utilisant `ex_joint_goal.py`. Au préalable, dans le dossier `pymoveit2/robots` créez un fichier pour votre propre robot, à partir du mien, `aloha_bot.py`.  
+```python
+#!/usr/bin/env python3
+from moveit.planning import MoveItPy
+from moveit.core.robot_state import RobotState
+import rclpy
+
+def main():
+    rclpy.init()
+    
+    # Créer l'interface MoveIt
+    moveit = MoveItPy(node_name="moveit_py_demo")
+    
+    # Obtenir le planning component (cf nom du "Planning Group" donné dans "setup assistant")
+    arm = moveit.get_planning_component("arm_group")
+    
+    # Définir une pose cible (cf nom donné dans "Robot Poses" dans "setup assistant")
+    arm.set_goal_state(configuration_name="home")
+    
+    # Planifier
+    plan_result = arm.plan()
+    
+    if plan_result:
+        # Exécuter
+        robot = moveit.get_robot()
+        robot.execute(plan_result.trajectory)
+    
+    rclpy.shutdown()
+
+if __name__ == '__main__':
+    main()
+```
 
 Tentez de faire un mouvement en cinématique inverse.
 

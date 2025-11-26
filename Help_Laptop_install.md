@@ -13,4 +13,5 @@ sudo apt-get install ros-$ROS_DISTRO-moveit
 sudo apt-get install ros-$ROS_DISTRO-ros-gz
 sudo apt-get install ros-$ROS_DISTRO-ros2-control
 sudo apt-get install ros-$ROS_DISTRO-ros2-controllers
+sudo apt-get install ros-$ROS_DISTRO-moveit-py ros-$ROS_DISTRO-moveit
 ```
