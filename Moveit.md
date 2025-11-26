@@ -118,7 +118,9 @@ Dans cette partie nous allons :
 
 ## 3. Réaliser un code simple de déplacement du bras 
 
-Ceci est optionnel pour cette année. Faites dabord la [section suivante](https://github.com/m0rph03nix/scara_cpe_4students/wiki/ros2_control).  
+
+- Adaptez le code ci-dessous pour piloter votre bras vers une position prédéfinie
+
 
 ```python
 #!/usr/bin/env python3
@@ -152,7 +154,7 @@ if __name__ == '__main__':
     main()
 ```
 
-Tentez de faire un mouvement en cinématique inverse.
+- Suite à la position prédéfinie, atteignez une position en cinématique inverse avec la méthode `set_goal_state`
 
 
 
