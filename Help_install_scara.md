@@ -41,11 +41,11 @@ Clonez les 3 paquets ci-dessous comme il suit :
 
 ```bash
 # dans src
-git clone https://github.com/ROBOTIS-GIT/dynamixel-workbench.git -b humble-devel
+git clone https://github.com/ROBOTIS-GIT/dynamixel-workbench.git -b jazzy
 # dans src
 git clone https://github.com/m0rph03nix/dynamixel_hardware.git -b humble
 # AU même niveau que 'my_robot'
-git clone https://github.com/m0rph03nix/scara_cpe_4students.git -b ros2-template
+git clone https://github.com/m0rph03nix/scara_cpe_4students.git -b ros2-jazzy-harmonic
 
 ```
 

@@ -26,9 +26,8 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
         git clone git@github.com:osrf/gazebo_models.git models  
     ```
 
-- [ ] Tapez `gazebo` dans votre terminal. Créez un "monde" sous Gazebo (l'image ci-dessous n'est qu'un exemple qui peut vous inspirer). Amusez-vous mais ne chargez pas trop. Ne mettez rien au centre pour pouvoir accueillir le robot. Enregistrez votre config dans un fichier `world` à mettre dans votre paquet :  
+- [ ] Tapez `gz sim` dans votre terminal. Créez un "monde" sous Gazebo. Amusez-vous mais ne chargez pas trop. Ne mettez rien au centre pour pouvoir accueillir le robot. Enregistrez votre config dans un fichier `.sdf` (ou `.world` l'ancien format) à mettre dans votre paquet :  
  
-    ![gazebo](images/gazebo_world.png)
 
 - [ ] Créez/complétez `mobile_base.gazebo.xacro` (à 'include' dans votre xacro principal) et complétez-le avec :
     - [ ] [Le plugin](Help_Gazebo_Plugins)
