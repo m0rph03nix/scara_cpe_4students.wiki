@@ -26,12 +26,25 @@ A cette étape, vous avez un modèle URDF valide. Il s'agit maintenant de :
 - [ ] Créez/complétez `mobile_base.gazebo.xacro` (à 'include' dans votre xacro principal) et complétez-le avec :
     - [ ] [Le plugin](Help_Gazebo_Plugins)
 
-    - Les couleurs et éventuellement, pour les pièces en contact avec le sol, les coefficients de friction (mu1, mu2). Exemple : 
+    - Les couleurs et éventuellement, pour les pièces en contact avec le sol, les coefficients de friction (mu, mu2). Exemple : 
         ```xml
         <gazebo reference="swivel_wheel_link">
-            <material>Gazebo/Orange</material>
-            <mu1 value="0.01" />
-            <mu2 value="0.01" />
+            <!-- Couleur du matériau, ici orange -->
+            <material>
+                <ambient>1.0 0.5 0.0 1.0</ambient>
+                <diffuse>1.0 0.5 0.0 1.0</diffuse>
+                <specular>0.5 0.5 0.5 1.0</specular>
+            </material>
+            
+            <!-- Friction -->
+            <surface>
+                <friction>
+                    <ode>
+                        <mu>0.01</mu>
+                        <mu2>0.01</mu2>
+                    </ode>
+                </friction>
+            </surface>
         </gazebo>
         ```  
 
